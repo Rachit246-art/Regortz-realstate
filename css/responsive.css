@@ -1,0 +1,203 @@
+/* ==========================================================================
+   RESPONSIVE DESIGN — ALL LAPTOP, TABLET & MOBILE SCREENS
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .nav-desktop,
+  .header-phone {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .property-filter {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filter-field {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 0.75rem;
+  }
+
+  .property-filter .btn-gold-solid {
+    grid-column: 1 / -1;
+  }
+
+  .property-asymmetric,
+  .offer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .video-showcase,
+  .journal-layout,
+  .why-us {
+    grid-template-columns: 1fr;
+  }
+
+  .why-us__media {
+    min-height: 380px;
+  }
+
+  .locations-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+
+  .location-card--hero {
+    grid-column: 1 / -1;
+    min-height: 300px;
+  }
+
+  .location-card {
+    min-height: 220px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-wrapper {
+    padding-top: 4.75rem;
+    background: linear-gradient(
+      to bottom,
+      var(--white) 0%,
+      var(--white) 300px,
+      var(--navy-deep) 300px,
+      var(--navy-deep) 100%
+    );
+  }
+
+  .hero-stats {
+    background-color: var(--navy-deep);
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    text-align: left;
+  }
+
+  .site-header {
+    padding-inline: 1rem;
+  }
+
+  .header-actions .btn-navy-solid {
+    display: none;
+  }
+
+  .hero {
+    padding-inline: 0.75rem;
+  }
+
+  .hero__frame {
+    min-height: calc(100svh - 6rem);
+    border-radius: 16px;
+  }
+
+  .hero__content {
+    padding: 2rem 1.5rem 4.5rem;
+  }
+
+  .hero__controls {
+    bottom: 1.25rem;
+    right: 1.5rem;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    text-align: left;
+  }
+
+  .section-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .editorial-intro__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .editorial-intro__img-wrap {
+    aspect-ratio: 4 / 3;
+  }
+
+  .editorial-intro__caption {
+    position: static;
+    max-width: 100%;
+    margin-top: 1.25rem;
+  }
+
+  .property-filter,
+  .property-asymmetric,
+  .offer-grid,
+  .locations-grid,
+  .journal-item {
+    grid-template-columns: 1fr;
+  }
+
+  .offer-card--elevated {
+    transform: none;
+  }
+
+  .video-card--featured {
+    min-height: 360px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-logo__name {
+    font-size: 1.05rem;
+  }
+
+  .brand-logo__sub {
+    font-size: 0.52rem;
+  }
+
+  .header-actions .btn-navy-solid {
+    padding: 0.55rem 0.85rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 8.5vw, 2.6rem);
+  }
+
+  .hero__ctas {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__ctas a {
+    width: 100%;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .why-us__media {
+    min-height: 280px;
+  }
+
+  .why-us__badge {
+    bottom: 1rem;
+    left: 1rem;
+    padding: 0.9rem 1.2rem;
+  }
+}

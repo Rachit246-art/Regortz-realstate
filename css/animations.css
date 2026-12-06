@@ -1,0 +1,93 @@
+/* ==========================================================================
+   ANIMATIONS & TRANSITIONS
+   ========================================================================== */
+
+@keyframes heroSlowZoom {
+  0% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes scrollDrop {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(200%);
+  }
+}
+
+/* 3D Perspective Containers */
+.hero,
+.property-asymmetric,
+.offer-grid,
+.video-showcase,
+.locations-grid,
+.journal-layout,
+.editorial-intro__grid {
+  perspective: 1200px;
+}
+
+.property-card,
+.offer-card,
+.video-card,
+.location-card,
+.journal-featured,
+.editorial-intro__visual,
+.hero__frame {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.property-card__badge,
+.offer-card__icon,
+.editorial-intro__caption,
+.why-us__badge {
+  transform: translateZ(28px);
+}
+
+/* Reveal States */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(28px) rotateX(6deg);
+  transition: opacity 0.85s var(--ease-luxury), transform 0.85s var(--ease-luxury);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0) rotateX(0deg);
+}
+
+.reveal-mask {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 1s var(--ease-luxury);
+}
+
+.reveal-mask.is-visible {
+  clip-path: inset(0 0 0 0);
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero__video,
+  .hero__poster,
+  .scroll-indicator__line::after {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .reveal-up,
+  .reveal-mask {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+}
