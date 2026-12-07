@@ -817,6 +817,33 @@ ul, ol {
   backdrop-filter: blur(6px);
 }
 
+.property-card__rating {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  background-color: rgba(11, 20, 37, 0.9);
+  border: 1px solid var(--gold);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 0.35rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  backdrop-filter: blur(6px);
+}
+
+.property-card__rating strong {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--gold);
+  margin-right: 0.15rem;
+}
+
+.property-card__review {
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
 .property-card__body {
   padding: 1.75rem 2rem;
   display: flex;
@@ -994,9 +1021,22 @@ ul, ol {
 }
 
 .offer-card__icon {
-  font-size: 1.15rem;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(220, 194, 143, 0.18), rgba(198, 161, 91, 0.05));
+  border: 1px solid rgba(198, 161, 91, 0.35);
+  box-shadow: 0 10px 22px rgba(16, 29, 53, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  display: grid;
+  place-items: center;
   color: var(--gold);
-  margin-bottom: 0.85rem;
+  margin-bottom: 1.1rem;
+  transition: transform 0.45s var(--ease-luxury), box-shadow 0.45s var(--ease-luxury);
+}
+
+.offer-card:hover .offer-card__icon {
+  transform: translateZ(34px) translateY(-4px) rotateY(8deg);
+  box-shadow: 0 16px 30px rgba(198, 161, 91, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.8);
 }
 
 .offer-card__title {
@@ -1247,6 +1287,90 @@ ul, ol {
 .video-card__loc {
   font-size: 0.88rem;
   color: rgba(255, 255, 255, 0.75);
+}
+
+/* Owner Review Score Badge & Parameter Bars */
+.review-score-badge {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 3;
+  background-color: rgba(11, 20, 37, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  padding: 0.55rem 0.95rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.review-score-badge strong {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.review-score-badge span {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.review-score-badge--sm {
+  top: 1rem;
+  right: 1rem;
+  padding: 0.4rem 0.75rem;
+}
+
+.review-score-badge--sm strong {
+  font-size: 1.25rem;
+}
+
+.video-card__verdict {
+  font-size: 0.88rem;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 0.6rem;
+  max-width: 52ch;
+}
+
+.review-params {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.65rem 1.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(198, 161, 91, 0.25);
+}
+
+.review-param {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.review-param strong {
+  color: var(--gold-light);
+  font-weight: 600;
+}
+
+.review-bar {
+  grid-column: 1 / -1;
+  height: 3px;
+  background-color: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.review-bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  border-radius: 999px;
 }
 
 .video-stack {

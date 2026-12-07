@@ -77,16 +77,17 @@
             <!-- Slide 1 -->
             <div class="hero__slide is-active">
               <div class="hero__media hero-parallax">
-                <img
-                  src="assets/images/hero-villa.jpg"
-                  alt="Luxury architectural residence with infinity pool at dusk"
-                  class="hero__poster"
-                  loading="eager"
-                  fetchpriority="high"
-                  decoding="async"
-                  width="1920"
-                  height="1080"
+                <video
+                  class="hero__video"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  poster="assets/images/hero-villa.jpg"
                 >
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-real-estate-agent-showing-a-luxury-house-43063-large.mp4" type="video/mp4">
+                </video>
               </div>
               <div class="hero__overlay" aria-hidden="true"></div>
               <div class="hero__content">
@@ -110,15 +111,17 @@
             <!-- Slide 2 -->
             <div class="hero__slide">
               <div class="hero__media hero-parallax">
-                <img
-                  src="assets/images/hero-penthouse.jpg"
-                  alt="Modern sky penthouse with panoramic city views"
-                  class="hero__poster"
-                  loading="lazy"
-                  decoding="async"
-                  width="1920"
-                  height="1080"
+                <video
+                  class="hero__video"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  poster="assets/images/hero-penthouse.jpg"
                 >
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-showing-a-modern-apartment-living-room-43059-large.mp4" type="video/mp4">
+                </video>
               </div>
               <div class="hero__overlay" aria-hidden="true"></div>
               <div class="hero__content">
@@ -142,15 +145,17 @@
             <!-- Slide 3 -->
             <div class="hero__slide">
               <div class="hero__media hero-parallax">
-                <img
-                  src="assets/images/hero-estate.jpg"
-                  alt="Timeless courtyard estate in New Delhi and Goa"
-                  class="hero__poster"
-                  loading="lazy"
-                  decoding="async"
-                  width="1920"
-                  height="1080"
+                <video
+                  class="hero__video"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  poster="assets/images/hero-estate.jpg"
                 >
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-man-walking-through-a-modern-house-43060-large.mp4" type="video/mp4">
+                </video>
               </div>
               <div class="hero__overlay" aria-hidden="true"></div>
               <div class="hero__content">
@@ -235,6 +240,7 @@
                 height="825"
               >
               <span class="property-card__badge">Featured Villa</span>
+              <span class="property-card__rating"><strong>9.4</strong>/10</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__top">
@@ -244,13 +250,14 @@
                 </div>
                 <span class="property-card__price">&#8377;42.5 Cr</span>
               </div>
+              <p class="property-card__review">&ldquo;Exceptional double-height living and golf-course frontage; ideal for private entertaining.&rdquo;</p>
               <div class="property-card__specs">
                 <span>5 Bedrooms</span>
                 <span>6 Bathrooms</span>
                 <span>11,400 Sq. Ft.</span>
               </div>
               <a href="#video-reviews" class="property-card__cta">
-                Watch Walkthrough <span class="property-card__arrow">&rarr;</span>
+                Watch Review <span class="property-card__arrow">&rarr;</span>
               </a>
             </div>
           </article>
@@ -267,6 +274,7 @@
                   height="506"
                 >
                 <span class="property-card__badge">Sky Penthouse</span>
+                <span class="property-card__rating"><strong>9.1</strong>/10</span>
               </div>
               <div class="property-card__body">
                 <div class="property-card__top">
@@ -276,13 +284,14 @@
                   </div>
                   <span class="property-card__price">&#8377;18.2 Cr</span>
                 </div>
+                <p class="property-card__review">&ldquo;Panoramic skyline views with strong acoustic insulation and generous terrace proportions.&rdquo;</p>
                 <div class="property-card__specs">
                   <span>4 Beds</span>
                   <span>5 Baths</span>
                   <span>6,200 Sq. Ft.</span>
                 </div>
                 <a href="#video-reviews" class="property-card__cta">
-                  Explore Residence <span class="property-card__arrow">&rarr;</span>
+                  Watch Review <span class="property-card__arrow">&rarr;</span>
                 </a>
               </div>
             </article>
@@ -298,6 +307,7 @@
                   height="506"
                 >
                 <span class="property-card__badge">Designer Residence</span>
+                <span class="property-card__rating"><strong>9.3</strong>/10</span>
               </div>
               <div class="property-card__body">
                 <div class="property-card__top">
@@ -307,13 +317,14 @@
                   </div>
                   <span class="property-card__price">&#8377;14.8 Cr</span>
                 </div>
+                <p class="property-card__review">&ldquo;Rare central courtyard light and heritage-grade stone craftsmanship in Jor Bagh.&rdquo;</p>
                 <div class="property-card__specs">
                   <span>4 Beds</span>
                   <span>4 Baths</span>
                   <span>4,850 Sq. Ft.</span>
                 </div>
                 <a href="#video-reviews" class="property-card__cta">
-                  Explore Residence <span class="property-card__arrow">&rarr;</span>
+                  Watch Review <span class="property-card__arrow">&rarr;</span>
                 </a>
               </div>
             </article>
@@ -345,13 +356,24 @@
               >
             </div>
             <div class="offer-card__body">
-              <div class="offer-card__icon" aria-hidden="true">&#9670;</div>
-              <h3 class="offer-card__title">Curated Luxury Estates</h3>
+              <div class="offer-card__icon icon-3d" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                  <defs>
+                    <linearGradient id="gold3d1" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#DCC28F"/>
+                      <stop offset="100%" stop-color="#9A7838"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M16 3L29 12V28H20V19H12V28H3V12L16 3Z" fill="url(#gold3d1)" fill-opacity="0.18" stroke="url(#gold3d1)" stroke-width="1.6" stroke-linejoin="round"/>
+                  <path d="M16 3V12M3 12L16 18L29 12" stroke="url(#gold3d1)" stroke-width="1.2" stroke-opacity="0.7"/>
+                </svg>
+              </div>
+              <h3 class="offer-card__title">Unfiltered Property Reviews</h3>
               <p class="offer-card__desc">
-                Handpicked villas, sky penthouses, and courtyard homes vetted for architectural pedigree, natural light, and long-term value.
+                Every residence is personally toured, critiqued, and rated out of 10 across architecture, light, privacy, and value.
               </p>
               <a href="#properties" class="offer-card__link">
-                View Residences <span>&rarr;</span>
+                View Rated Homes <span>&rarr;</span>
               </a>
             </div>
           </article>
@@ -368,13 +390,24 @@
               >
             </div>
             <div class="offer-card__body">
-              <div class="offer-card__icon" aria-hidden="true">&#9654;</div>
-              <h3 class="offer-card__title">Cinematic Property Films</h3>
+              <div class="offer-card__icon icon-3d" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                  <defs>
+                    <linearGradient id="gold3d2" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#DCC28F"/>
+                      <stop offset="100%" stop-color="#9A7838"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="3" y="6" width="26" height="20" rx="4" fill="url(#gold3d2)" fill-opacity="0.18" stroke="url(#gold3d2)" stroke-width="1.6"/>
+                  <polygon points="13,11 22,16 13,21" fill="url(#gold3d2)"/>
+                </svg>
+              </div>
+              <h3 class="offer-card__title">Cinematic Video Walkthroughs</h3>
               <p class="offer-card__desc">
-                Unhurried, 4K architectural walkthroughs that reveal true proportions, acoustic privacy, and neighborhood character.
+                Full-length, unscripted video tours where our founder walks you through every room, view, and neighborhood detail.
               </p>
               <a href="#video-reviews" class="offer-card__link">
-                Watch Films <span>&rarr;</span>
+                Watch Video Reviews <span>&rarr;</span>
               </a>
             </div>
           </article>
@@ -391,13 +424,23 @@
               >
             </div>
             <div class="offer-card__body">
-              <div class="offer-card__icon" aria-hidden="true">&#9813;</div>
-              <h3 class="offer-card__title">Private Buyer Advisory</h3>
+              <div class="offer-card__icon icon-3d" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                  <defs>
+                    <linearGradient id="gold3d3" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#DCC28F"/>
+                      <stop offset="100%" stop-color="#9A7838"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M16 3L20 11L29 12.3L22.5 18.6L24 27.5L16 23.3L8 27.5L9.5 18.6L3 12.3L12 11L16 3Z" fill="url(#gold3d3)" fill-opacity="0.18" stroke="url(#gold3d3)" stroke-width="1.6" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="offer-card__title">Parameter-Based Ratings</h3>
               <p class="offer-card__desc">
-                Discreet off-market access, title diligence, and micro-market valuation insights tailored for discerning families and NRIs.
+                Transparent 10-point scorecards covering build quality, natural light, acoustic privacy, and long-term appreciation.
               </p>
               <a href="#enquiry" class="offer-card__link">
-                Learn More <span>&rarr;</span>
+                Request Dossier <span>&rarr;</span>
               </a>
             </div>
           </article>
@@ -466,7 +509,7 @@
 
         <div class="video-showcase">
           <!-- Featured Video -->
-          <article class="video-card video-card--featured reveal-up" data-video-id="dQw4w9WgXcQ" role="button" tabindex="0" aria-label="Play film: Inside DLF Camellias Sky Villa">
+          <article class="video-card video-card--featured reveal-up" data-video-id="8B9OaGMvxaU" data-title="Inside Gurugram's Most Private Golf-Facing Sky Villa" data-score="9.4" role="button" tabindex="0" aria-label="Play film: Inside DLF Camellias Sky Villa">
             <div class="video-card__thumb">
               <img
                 src="assets/images/offer-films.jpg"
@@ -477,6 +520,9 @@
                 height="800"
               >
               <div class="video-card__scrim"></div>
+              <div class="review-score-badge">
+                <strong>9.4</strong><span>/ 10</span>
+              </div>
               <button class="play-btn" type="button" aria-label="Play Video">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <polygon points="6,4 20,12 6,20"></polygon>
@@ -484,19 +530,42 @@
               </button>
               <div class="video-card__info">
                 <div class="video-card__meta">
-                  <span>Architectural Review</span>
+                  <span>Owner&rsquo;s Video Review</span>
                   <span>&bull;</span>
                   <span>12:40 Min</span>
                 </div>
                 <h3 class="video-card__title">Inside Gurugram&rsquo;s Most Private Golf-Facing Sky Villa</h3>
                 <p class="video-card__loc">DLF Phase 5, Gurugram</p>
+                <p class="video-card__verdict">&ldquo;Unmatched golf-course views and acoustic privacy, with rare double-height natural light.&rdquo;</p>
+                <div class="review-params">
+                  <div class="review-param">
+                    <span>Architecture</span>
+                    <div class="review-bar"><i style="width: 96%"></i></div>
+                    <strong>9.6</strong>
+                  </div>
+                  <div class="review-param">
+                    <span>Natural Light</span>
+                    <div class="review-bar"><i style="width: 94%"></i></div>
+                    <strong>9.4</strong>
+                  </div>
+                  <div class="review-param">
+                    <span>Location &amp; Privacy</span>
+                    <div class="review-bar"><i style="width: 92%"></i></div>
+                    <strong>9.2</strong>
+                  </div>
+                  <div class="review-param">
+                    <span>Value</span>
+                    <div class="review-bar"><i style="width: 90%"></i></div>
+                    <strong>9.0</strong>
+                  </div>
+                </div>
               </div>
             </div>
           </article>
 
           <!-- Two Smaller Video Previews -->
           <div class="video-stack">
-            <article class="video-card video-card--small reveal-up" data-video-id="M7lc1UVf-VE" role="button" tabindex="0" aria-label="Play film: Worli Sea-Face Penthouse Tour">
+            <article class="video-card video-card--small reveal-up" data-video-id="M7lc1UVf-VE" data-title="A Sea-Facing Duplex Above Worli" data-score="9.1" role="button" tabindex="0" aria-label="Play film: Worli Sea-Face Penthouse Tour">
               <div class="video-card__thumb">
                 <img
                   src="assets/images/video-worli.jpg"
@@ -507,6 +576,9 @@
                   height="562"
                 >
                 <div class="video-card__scrim"></div>
+                <div class="review-score-badge review-score-badge--sm">
+                  <strong>9.1</strong><span>/ 10</span>
+                </div>
                 <button class="play-btn" type="button" aria-label="Play Video">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <polygon points="6,4 20,12 6,20"></polygon>
@@ -514,17 +586,17 @@
                 </button>
                 <div class="video-card__info">
                   <div class="video-card__meta">
-                    <span>Penthouse Tour</span>
+                    <span>Penthouse Review</span>
                     <span>&bull;</span>
                     <span>08:15 Min</span>
                   </div>
                   <h3 class="video-card__title">A Sea-Facing Duplex Above Worli</h3>
-                  <p class="video-card__loc">Worli, Mumbai</p>
+                  <p class="video-card__loc">Worli, Mumbai &bull; View 9.5 &bull; Privacy 8.9</p>
                 </div>
               </div>
             </article>
 
-            <article class="video-card video-card--small reveal-up" data-video-id="ysz5S6PUM-U" role="button" tabindex="0" aria-label="Play film: Assagao Heritage Villa Review">
+            <article class="video-card video-card--small reveal-up" data-video-id="ysz5S6PUM-U" data-title="Laterite & Light: An Assagao Courtyard Estate" data-score="9.3" role="button" tabindex="0" aria-label="Play film: Assagao Heritage Villa Review">
               <div class="video-card__thumb">
                 <img
                   src="assets/images/video-goa.jpg"
@@ -535,6 +607,9 @@
                   height="562"
                 >
                 <div class="video-card__scrim"></div>
+                <div class="review-score-badge review-score-badge--sm">
+                  <strong>9.3</strong><span>/ 10</span>
+                </div>
                 <button class="play-btn" type="button" aria-label="Play Video">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <polygon points="6,4 20,12 6,20"></polygon>
@@ -547,7 +622,7 @@
                     <span>09:50 Min</span>
                   </div>
                   <h3 class="video-card__title">Laterite &amp; Light: An Assagao Courtyard Estate</h3>
-                  <p class="video-card__loc">North Goa</p>
+                  <p class="video-card__loc">North Goa &bull; Architecture 9.6 &bull; Value 9.1</p>
                 </div>
               </div>
             </article>
