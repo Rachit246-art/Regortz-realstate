@@ -49,10 +49,66 @@
   transform: translateZ(28px);
 }
 
+/* React Bits: SpotlightCard Gold Radial Glow */
+.property-card,
+.offer-card,
+.video-card {
+  --spot-x: 50%;
+  --spot-y: 50%;
+  position: relative;
+}
+
+.property-card::before,
+.offer-card::before,
+.video-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    420px circle at var(--spot-x) var(--spot-y),
+    rgba(220, 194, 143, 0.16),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.property-card:hover::before,
+.offer-card:hover::before,
+.video-card:hover::before {
+  opacity: 1;
+}
+
+/* React Bits: ShinyText Metallic Shimmer */
+@keyframes shinySweep {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+.serif-italic {
+  background: linear-gradient(
+    110deg,
+    #C6A15B 35%,
+    #FFF3D6 50%,
+    #C6A15B 65%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shinySweep 6s linear infinite;
+}
+
 /* Reveal States */
 .reveal-up {
-  opacity: 0;
-  transform: translateY(28px) rotateX(6deg);
+  opacity: 1;
+  transform: translateY(0) rotateX(0deg);
   transition: opacity 0.85s var(--ease-luxury), transform 0.85s var(--ease-luxury);
 }
 
@@ -90,4 +146,82 @@
     clip-path: none !important;
     transition: none !important;
   }
+}
+
+/* ==========================================================================
+   LUXURY PAGE LOADER, PAGE TRANSITIONS & SLOW REVEALS (ALL PAGES)
+   ========================================================================== */
+.rego-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background-color: var(--navy-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  transition: opacity 0.9s var(--ease-luxury), visibility 0.9s;
+}
+
+.rego-preloader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.rego-preloader__logo {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  animation: loaderPulse 1.6s ease-in-out infinite alternate;
+}
+
+.rego-preloader__line {
+  width: 140px;
+  height: 2px;
+  background: rgba(198, 161, 91, 0.2);
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.rego-preloader__line::after {
+  content: '';
+  display: block;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  animation: loaderSlide 1.1s var(--ease-luxury) infinite;
+}
+
+@keyframes loaderPulse {
+  from { opacity: 0.65; }
+  to { opacity: 1; }
+}
+
+@keyframes loaderSlide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+
+body.is-leaving {
+  opacity: 0;
+  transition: opacity 0.45s var(--ease-luxury);
+}
+
+.smooth-reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 1.05s var(--ease-luxury), transform 1.05s var(--ease-luxury);
+}
+
+.smooth-reveal.is-shown {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rego-preloader { display: none !important; }
+  .smooth-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 }

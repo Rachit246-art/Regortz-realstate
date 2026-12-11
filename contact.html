@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — REGOLANDZ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .contact-split { display: grid; grid-template-columns: 1fr 1.25fr; gap: 2.5rem; align-items: stretch; }
+    .contact-info-card { background: var(--navy-deep); color: var(--white); border-radius: 18px; padding: clamp(2rem, 4vw, 3rem); border: 1px solid rgba(198,161,91,0.3); display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; }
+    .contact-form-card { background: var(--white); border-radius: 18px; padding: clamp(2rem, 4vw, 3rem); border: 1px solid var(--border-subtle); box-shadow: 0 20px 50px rgba(16,29,53,0.06); display: grid; gap: 1.25rem; }
+    .contact-form-card input, .contact-form-card select, .contact-form-card textarea { width: 100%; padding: 0.9rem 1rem; border: 1px solid var(--border-subtle); border-radius: 8px; font-family: inherit; font-size: 0.94rem; background: var(--warm-bg); }
+    @media (max-width: 900px) { .contact-split { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About us</a><a href="properties.html" class="nav-link">Explore Properties</a><a href="tours.html" class="nav-link">Property Tours</a><a href="ratings.html" class="nav-link">Ratings</a><a href="why-us.html" class="nav-link">Why us?</a><a href="gallery.html" class="nav-link">Gallery</a><a href="testimonials.html" class="nav-link">Testimonials</a><a href="contact.html" class="nav-link is-active">Contact</a>
+      </nav>
+      <div class="header-actions"><button class="hamburger" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button></div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav">
+      <a href="index.html" class="mobile-menu__link">Home</a><a href="about.html" class="mobile-menu__link">About us</a><a href="properties.html" class="mobile-menu__link">Explore Properties</a><a href="tours.html" class="mobile-menu__link">Property Tours</a><a href="ratings.html" class="mobile-menu__link">Ratings</a><a href="why-us.html" class="mobile-menu__link">Why us?</a><a href="gallery.html" class="mobile-menu__link">Gallery</a><a href="testimonials.html" class="mobile-menu__link">Testimonials</a><a href="contact.html" class="mobile-menu__link">Contact</a>
+    </nav>
+  </div>
+
+  <main style="padding-top: 7.5rem; background: var(--warm-bg);">
+    <section style="padding-bottom: 5rem;">
+      <div class="container">
+        <div class="offer-header">
+          <span class="offer-bracket">[ CONTACT REGOLANDZ ]</span>
+          <h1 class="section-title">Have a property worth <span class="serif-italic">showcasing?</span></h1>
+          <p class="offer-subtitle">Let REGOLANDZ tell its story or connect you directly with a verified property owner.</p>
+        </div>
+
+        <div class="contact-split">
+          <div class="contact-info-card">
+            <div>
+              <span class="micro-label">Private Desk</span>
+              <h2 style="font-family: var(--font-serif); font-size: 2rem; margin-block: 0.5rem 1rem;">Direct Advisory &amp; Film Requests</h2>
+              <p style="color: var(--text-light-muted); font-size: 0.94rem;">Whether you are a homeowner wishing to showcase a residence or a buyer seeking an unedited dossier, our team responds within 4 business hours.</p>
+            </div>
+            <div style="display: grid; gap: 1rem; border-top: 1px solid rgba(198,161,91,0.25); padding-top: 1.5rem;">
+              <div><span class="micro-label">Phone</span><p style="font-size: 1.1rem; margin-top: 0.2rem;"><a href="tel:+919810045678">+91 98100 45678</a></p></div>
+              <div><span class="micro-label">Email</span><p style="font-size: 1.05rem; margin-top: 0.2rem;"><a href="mailto:concierge@regolandz.in">concierge@regolandz.in</a></p></div>
+              <div><span class="micro-label">Studio</span><p style="color: var(--text-light-muted); font-size: 0.92rem; margin-top: 0.2rem;">Lavelle Road, Bengaluru &bull; Mon&ndash;Sat, 10 AM &ndash; 7 PM</p></div>
+            </div>
+            <a href="https://wa.me/919810045678" target="_blank" rel="noopener noreferrer" class="btn-gold-solid">Chat on WhatsApp</a>
+          </div>
+
+          <form class="contact-form-card" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Request Sent ✓';">
+            <select aria-label="Enquiry Type">
+              <option>Showcase My Property on REGOLANDZ</option>
+              <option>Request Direct Owner Connection (REGO DIRECT)</option>
+              <option>Book a Custom Property Tour</option>
+            </select>
+            <input type="text" placeholder="Your Full Name" required>
+            <input type="tel" placeholder="Phone / WhatsApp Number" required>
+            <input type="text" placeholder="Locality / Property Name">
+            <textarea rows="4" placeholder="Tell us about your property or requirement..."></textarea>
+            <button type="submit" class="btn-navy-solid" style="padding: 1rem;">Submit Request &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a><p>Real tours. Transparent reviews. Direct connections.</p></div>
+        <div><h4 class="footer-heading">Explore</h4><ul class="footer-links"><li><a href="properties.html">Explore Properties</a></li><li><a href="tours.html">Property Tours</a></li><li><a href="ratings.html">Ratings &amp; Reviews</a></li><li><a href="why-us.html">Why us?</a></li></ul></div>
+        <div><h4 class="footer-heading">Resources</h4><ul class="footer-links"><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#blogs">Blogs &amp; Journal</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="testimonials.html">Testimonials</a></li></ul></div>
+        <div><h4 class="footer-heading">Contact</h4><ul class="footer-links"><li><a href="tel:+919810045678">+91 98100 45678</a></li><li><a href="contact.html">Showcase Your Property</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 REGOLANDZ. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script>document.addEventListener('DOMContentLoaded', () => { if (typeof initNavigation === 'function') initNavigation(); });</script>
+</body>
+</html>

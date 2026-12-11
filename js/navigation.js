@@ -2,13 +2,14 @@
    NAVIGATION & SCROLL PROGRESS
    ========================================================================== */
 function initNavigation() {
-  const header = document.getElementById('siteHeader');
+  const header = document.getElementById('siteHeader') || document.querySelector('.site-header');
   const hamburger = document.getElementById('hamburgerBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   const mobileLinks = document.querySelectorAll('.mobile-menu__link');
   const progressBar = document.getElementById('scrollProgressBar');
 
-  if (!header) return;
+  if (!header || header.dataset.navInit) return;
+  header.dataset.navInit = '1';
 
   const updateScrollUI = () => {
     const scrollY = window.scrollY || window.pageYOffset;
@@ -46,3 +47,5 @@ function initNavigation() {
     });
   }
 }
+
+document.addEventListener('DOMContentLoaded', initNavigation);

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contemporary 4 BHK Luxury Villa — REGOLANDZ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .detail-page { padding-top: 6.5rem; padding-bottom: 5rem; background-color: var(--warm-bg); }
+    .detail-container { max-width: 960px; margin: 0 auto; padding-inline: var(--gutter); display: flex; flex-direction: column; gap: 2rem; }
+    .detail-breadcrumb { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--text-muted); }
+    .detail-breadcrumb a:hover { color: var(--gold); }
+    .detail-video-card { position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: 16 / 9; background: var(--navy-dark); cursor: pointer; border: 1px solid rgba(198,161,91,0.3); }
+    .detail-video-card img { width: 100%; height: 100%; object-fit: cover; }
+    .detail-video-overlay { position: absolute; inset: 0; background: rgba(11, 20, 37, 0.42); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.85rem; color: var(--white); }
+    .detail-video-overlay span { font-size: 0.9rem; letter-spacing: 0.08em; }
+    .detail-card { background: var(--navy-deep); color: var(--white); border-radius: 18px; padding: clamp(1.5rem, 3.5vw, 2.5rem); border: 1px solid rgba(198,161,91,0.25); }
+    .detail-id { font-size: 0.72rem; letter-spacing: 0.16em; color: var(--gold-light); text-transform: uppercase; margin-bottom: 0.5rem; }
+    .detail-title { font-family: var(--font-serif); font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 500; line-height: 1.1; margin-bottom: 0.5rem; }
+    .detail-loc { color: var(--text-light-muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .detail-price { font-family: var(--font-serif); font-size: 2.2rem; color: var(--gold-light); margin-bottom: 1.5rem; }
+    .detail-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .detail-spec { background: rgba(25, 42, 69, 0.65); border: 1px solid rgba(198,161,91,0.2); border-radius: 12px; padding: 1.1rem; text-align: center; }
+    .detail-spec strong { display: block; font-size: 1.1rem; color: var(--white); margin-bottom: 0.2rem; }
+    .detail-spec span { font-size: 0.75rem; color: var(--text-light-muted); }
+    .rego-header { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.75rem; }
+    .rego-ring { width: 88px; height: 88px; border-radius: 50%; border: 4px solid var(--gold); display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0; }
+    .rego-ring strong { font-family: var(--font-serif); font-size: 2rem; line-height: 1; color: var(--gold-light); }
+    .rego-ring span { font-size: 0.72rem; color: var(--text-light-muted); }
+    .rego-cats { display: flex; flex-direction: column; gap: 1rem; }
+    .rego-cat-head { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 0.35rem; }
+    .verdict-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-block: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .verdict-liked h4 { color: #4ade80; margin-bottom: 0.65rem; font-size: 0.9rem; }
+    .verdict-consider h4 { color: #f87171; margin-bottom: 0.65rem; font-size: 0.9rem; }
+    .verdict-cols li { font-size: 0.88rem; color: rgba(255,255,255,0.85); margin-bottom: 0.4rem; }
+    .rego-direct-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.25rem; }
+    .btn-whatsapp { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.9rem 1.5rem; background: #16a34a; color: #fff; border-radius: 8px; font-weight: 600; font-size: 0.85rem; }
+    @media (max-width: 640px) { .detail-specs, .verdict-cols, .rego-direct-actions { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="REGOLANDZ Home">
+        <img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38">
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About us</a>
+        <a href="properties.html" class="nav-link is-active">Explore Properties</a>
+        <a href="tours.html" class="nav-link">Property Tours</a>
+        <a href="ratings.html" class="nav-link">Ratings</a>
+        <a href="why-us.html" class="nav-link">Why us?</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav">
+      <a href="index.html" class="mobile-menu__link">Home</a><a href="about.html" class="mobile-menu__link">About us</a><a href="properties.html" class="mobile-menu__link">Explore Properties</a><a href="tours.html" class="mobile-menu__link">Property Tours</a><a href="ratings.html" class="mobile-menu__link">Ratings</a><a href="why-us.html" class="mobile-menu__link">Why us?</a><a href="gallery.html" class="mobile-menu__link">Gallery</a><a href="testimonials.html" class="mobile-menu__link">Testimonials</a><a href="contact.html" class="mobile-menu__link">Contact</a>
+    </nav>
+  </div>
+
+  <main class="detail-page">
+    <div class="detail-container">
+      <div class="detail-breadcrumb">
+        <span><a href="index.html">REGOLANDZ</a> / Buy / Villas</span>
+        <span>RL-BLR-0001</span>
+      </div>
+
+      <!-- Video Tour Player Card -->
+      <div class="detail-video-card video-card" data-video-id="8B9OaGMvxaU" role="button" tabindex="0">
+        <img src="assets/images/hero-estate.jpg" alt="Contemporary 4 BHK Luxury Villa">
+        <div class="detail-video-overlay">
+          <button class="play-btn" type="button" style="position:static; transform:none;" aria-label="Play Property Tour">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+          </button>
+          <span>Watch complete property tour</span>
+        </div>
+      </div>
+
+      <!-- Property Summary Card -->
+      <section class="detail-card">
+        <p class="detail-id">PROPERTY ID: RL-BLR-0001 &bull; VERIFIED LISTING</p>
+        <h1 class="detail-title">Contemporary 4 BHK Luxury Villa</h1>
+        <p class="detail-loc">&#128205; Yelahanka, Bengaluru</p>
+        <div class="detail-price">&#8377;2.85 Crore</div>
+        <div class="detail-specs">
+          <div class="detail-spec"><strong>4 BHK</strong><span>Bedrooms</span></div>
+          <div class="detail-spec"><strong>3,200</strong><span>Built-up sq.ft</span></div>
+          <div class="detail-spec"><strong>East</strong><span>Facing</span></div>
+        </div>
+      </section>
+
+      <!-- REGORATINGS 7-Category Assessment -->
+      <section class="detail-card">
+        <div class="rego-header">
+          <div class="rego-ring"><strong>82</strong><span>/100</span></div>
+          <div>
+            <span class="micro-label">Independent Assessment</span>
+            <h2 style="font-family:var(--font-serif); font-size:1.7rem;">REGORATINGS &mdash; Very Good</h2>
+            <p style="font-size:0.84rem; color:var(--text-light-muted);">Based on 7 assessment categories</p>
+          </div>
+        </div>
+        <div class="rego-cats">
+          <div><div class="rego-cat-head"><span>Location &amp; surroundings</span><strong>17/20</strong></div><div class="review-bar"><i style="width:85%"></i></div></div>
+          <div><div class="rego-cat-head"><span>Connectivity</span><strong>12/15</strong></div><div class="review-bar"><i style="width:80%"></i></div></div>
+          <div><div class="rego-cat-head"><span>Value for money</span><strong>12/15</strong></div><div class="review-bar"><i style="width:80%"></i></div></div>
+          <div><div class="rego-cat-head"><span>Property condition</span><strong>11/15</strong></div><div class="review-bar"><i style="width:73%"></i></div></div>
+          <div><div class="rego-cat-head"><span>Neighbourhood &amp; lifestyle</span><strong>13/15</strong></div><div class="review-bar"><i style="width:87%"></i></div></div>
+          <div><div class="rego-cat-head"><span>Layout &amp; ventilation</span><strong>9/10</strong></div><div class="review-bar"><i style="width:90%"></i></div></div>
+          <div><div class="rego-cat-head"><span>Amenities &amp; utilities</span><strong>8/10</strong></div><div class="review-bar"><i style="width:80%"></i></div></div>
+        </div>
+      </section>
+
+      <!-- Verdict & REGO DIRECT -->
+      <section class="detail-card">
+        <h2 style="font-family:var(--font-serif); font-size:1.75rem; margin-bottom:0.65rem;">The REGOLANDZ Verdict</h2>
+        <p style="color:var(--text-light-muted); font-size:0.94rem;">
+          An attractive option for families seeking spacious living in a quieter neighbourhood, provided their daily commute is manageable.
+        </p>
+        <div class="verdict-cols">
+          <div class="verdict-liked">
+            <h4>What we liked</h4>
+            <ul>
+              <li>&#10003; Spacious interiors</li>
+              <li>&#10003; Natural lighting</li>
+              <li>&#10003; Quiet surroundings</li>
+            </ul>
+          </div>
+          <div class="verdict-consider">
+            <h4>What to consider</h4>
+            <ul>
+              <li>&ndash; Limited public transport</li>
+              <li>&ndash; Higher upkeep costs</li>
+              <li>&ndash; Peak-hour commute</li>
+            </ul>
+          </div>
+        </div>
+        <h3 style="font-size:1rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold-light);">REGO DIRECT</h3>
+        <p style="color:var(--text-light-muted); font-size:0.88rem; margin-top:0.35rem;">Contact the property owner directly. No contact-unlock charges.</p>
+        <div class="rego-direct-actions">
+          <a href="tel:+919810045678" class="btn-gold-outline">Call Owner</a>
+          <a href="https://wa.me/919810045678" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">WhatsApp</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="video-modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Property Film Player">
+    <div class="video-modal__dialog">
+      <button class="video-modal__close" id="videoModalClose" type="button">Close &times;</button>
+      <div class="video-modal__frame" id="videoModalFrame"></div>
+    </div>
+  </div>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/video-player.js" defer></script>
+  <script>document.addEventListener('DOMContentLoaded', () => { if (typeof initVideoPlayer === 'function') initVideoPlayer(); });</script>
+</body>
+</html>

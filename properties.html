@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Properties — REGOLANDZ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About us</a>
+        <a href="properties.html" class="nav-link is-active">Explore Properties</a>
+        <a href="tours.html" class="nav-link">Property Tours</a>
+        <a href="ratings.html" class="nav-link">Ratings</a>
+        <a href="why-us.html" class="nav-link">Why us?</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav">
+      <a href="index.html" class="mobile-menu__link">Home</a>
+      <a href="about.html" class="mobile-menu__link">About us</a>
+      <a href="properties.html" class="mobile-menu__link">Explore Properties</a>
+      <a href="tours.html" class="mobile-menu__link">Property Tours</a>
+      <a href="ratings.html" class="mobile-menu__link">Ratings</a>
+      <a href="why-us.html" class="mobile-menu__link">Why us?</a>
+      <a href="gallery.html" class="mobile-menu__link">Gallery</a>
+      <a href="testimonials.html" class="mobile-menu__link">Testimonials</a>
+      <a href="contact.html" class="mobile-menu__link">Contact</a>
+    </nav>
+  </div>
+
+  <main style="padding-top: 7rem; padding-bottom: 5rem; background: var(--warm-bg);">
+    <div class="container">
+      <div class="section-header-split">
+        <div>
+          <span class="micro-label">Verified Portfolio</span>
+          <h1 class="section-title">Explore <span class="serif-italic">Properties</span></h1>
+        </div>
+        <span class="gold-divider"></span>
+      </div>
+
+      <div class="locality-tabs" id="propCatTabs" style="margin-bottom: 2.5rem;">
+        <button class="locality-tab is-active" type="button" data-cat="all">All Properties</button>
+        <button class="locality-tab" type="button" data-cat="buy">Buy</button>
+        <button class="locality-tab" type="button" data-cat="rent">Rent</button>
+        <button class="locality-tab" type="button" data-cat="villas">Villas</button>
+        <button class="locality-tab" type="button" data-cat="apartments">Apartments</button>
+        <button class="locality-tab" type="button" data-cat="houses">Independent Houses</button>
+        <button class="locality-tab" type="button" data-cat="plots">Plots &amp; Lands</button>
+        <button class="locality-tab" type="button" data-cat="commercial">Commercial</button>
+        <button class="locality-tab" type="button" data-cat="luxury">Luxury</button>
+      </div>
+
+      <div class="tours-grid" id="propCatalogGrid">
+        <a href="property-detail.html" class="video-card" data-cats="buy villas luxury" style="text-decoration:none;">
+          <div class="video-card__thumb">
+            <img src="assets/images/hero-estate.jpg" alt="Contemporary 4 BHK Luxury Villa">
+            <span class="tour-duration">Buy &bull; Villa</span>
+          </div>
+          <div class="tour-card__body">
+            <h3 class="tour-card__title">Contemporary 4 BHK Luxury Villa</h3>
+            <p class="tour-card__loc">Yelahanka, Bengaluru &bull; 3,200 sq.ft</p>
+            <div class="tour-card__footer">
+              <span class="tour-card__price">&#8377;2.85 Cr</span>
+              <span class="tour-card__rating">REGORATING <strong>82/100</strong></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="video-card" data-cats="buy apartments luxury" style="text-decoration:none;">
+          <div class="video-card__thumb">
+            <img src="assets/images/prop-noida.jpg" alt="Skyline Terrace Apartment">
+            <span class="tour-duration">Buy &bull; Apartment</span>
+          </div>
+          <div class="tour-card__body">
+            <h3 class="tour-card__title">Skyline Terrace Apartment</h3>
+            <p class="tour-card__loc">Whitefield, Bengaluru &bull; 2,450 sq.ft</p>
+            <div class="tour-card__footer">
+              <span class="tour-card__price">&#8377;1.45 Cr</span>
+              <span class="tour-card__rating">REGORATING <strong>88/100</strong></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="video-card" data-cats="buy houses luxury" style="text-decoration:none;">
+          <div class="video-card__thumb">
+            <img src="assets/images/prop-delhi.jpg" alt="Heritage Courtyard House">
+            <span class="tour-duration">Buy &bull; Independent House</span>
+          </div>
+          <div class="tour-card__body">
+            <h3 class="tour-card__title">Heritage Courtyard House</h3>
+            <p class="tour-card__loc">Jayanagar, Bengaluru &bull; 4,100 sq.ft</p>
+            <div class="tour-card__footer">
+              <span class="tour-card__price">&#8377;4.10 Cr</span>
+              <span class="tour-card__rating">REGORATING <strong>92/100</strong></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="video-card" data-cats="rent apartments" style="text-decoration:none;">
+          <div class="video-card__thumb">
+            <img src="assets/images/editorial-living.jpg" alt="Minimalist Garden Duplex">
+            <span class="tour-duration">Rent &bull; Apartment</span>
+          </div>
+          <div class="tour-card__body">
+            <h3 class="tour-card__title">Minimalist Garden Duplex</h3>
+            <p class="tour-card__loc">Hebbal, Bengaluru &bull; 2,800 sq.ft</p>
+            <div class="tour-card__footer">
+              <span class="tour-card__price">&#8377;1.35 L/mo</span>
+              <span class="tour-card__rating">REGORATING <strong>87/100</strong></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="video-card" data-cats="buy plots" style="text-decoration:none;">
+          <div class="video-card__thumb">
+            <img src="assets/images/loc-gurugram.jpg" alt="Corner Villa Plot">
+            <span class="tour-duration">Buy &bull; Plot</span>
+          </div>
+          <div class="tour-card__body">
+            <h3 class="tour-card__title">Devanahalli Corner Estate Plot</h3>
+            <p class="tour-card__loc">North Bengaluru &bull; 5,400 sq.ft</p>
+            <div class="tour-card__footer">
+              <span class="tour-card__price">&#8377;1.90 Cr</span>
+              <span class="tour-card__rating">REGORATING <strong>85/100</strong></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="video-card" data-cats="buy commercial" style="text-decoration:none;">
+          <div class="video-card__thumb">
+            <img src="assets/images/video-worli.jpg" alt="Boutique Commercial Studio">
+            <span class="tour-duration">Buy &bull; Commercial</span>
+          </div>
+          <div class="tour-card__body">
+            <h3 class="tour-card__title">Indiranagar Boutique Studio Floor</h3>
+            <p class="tour-card__loc">Indiranagar, Bengaluru &bull; 3,600 sq.ft</p>
+            <div class="tour-card__footer">
+              <span class="tour-card__price">&#8377;5.20 Cr</span>
+              <span class="tour-card__rating">REGORATING <strong>90/100</strong></span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <section class="enquiry-cta">
+    <div class="enquiry-cta__inner">
+      <span class="micro-label">REGO DIRECT</span>
+      <h2 class="enquiry-cta__title">Looking for something <span class="serif-italic">specific?</span></h2>
+      <p class="enquiry-cta__text">Tell us your preferred locality and budget, and our team will share matching REGORATED tours.</p>
+      <div class="enquiry-cta__actions">
+        <a href="contact.html" class="btn-gold-solid">Request Custom Tour</a>
+        <a href="tours.html" class="btn-gold-outline">Watch All Tours</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a>
+          <p>Real tours. Transparent reviews. Direct connections.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="properties.html">Explore Properties</a></li>
+            <li><a href="tours.html">Property Tours</a></li>
+            <li><a href="ratings.html">Ratings &amp; Reviews</a></li>
+            <li><a href="why-us.html">Why us?</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="index.html#blogs">Blogs &amp; Journal</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+919810045678">+91 98100 45678</a></li>
+            <li><a href="contact.html">Showcase Your Property</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 REGOLANDZ. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof initNavigation === 'function') initNavigation();
+      const tabs = document.querySelectorAll('#propCatTabs .locality-tab');
+      const cards = document.querySelectorAll('#propCatalogGrid .video-card');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const cat = tab.dataset.cat;
+          tabs.forEach((t) => t.classList.remove('is-active'));
+          tab.classList.add('is-active');
+          cards.forEach((c) => {
+            c.style.display = (cat === 'all' || c.dataset.cats.includes(cat)) ? '' : 'none';
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

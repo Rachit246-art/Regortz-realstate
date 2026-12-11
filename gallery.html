@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — REGOLANDZ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .gallery-mosaic { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 230px; gap: 1.25rem; }
+    .gallery-mosaic .gallery-item { height: 100%; position: relative; }
+    .gallery-mosaic .gallery-item img { height: 100%; aspect-ratio: auto; }
+    .gallery-mosaic .gallery-item--wide { grid-column: span 2; grid-row: span 2; }
+    .gallery-mosaic .gallery-item--tall { grid-row: span 2; }
+    .gallery-caption-hover { position: absolute; inset: auto 0 0 0; padding: 1rem 1.25rem; background: linear-gradient(180deg, transparent, rgba(11,20,37,0.88)); color: #fff; font-size: 0.82rem; opacity: 0; transition: opacity 0.35s ease; text-align: left; }
+    .gallery-item:hover .gallery-caption-hover { opacity: 1; }
+    @media (max-width: 900px) { .gallery-mosaic { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; } }
+    @media (max-width: 560px) { .gallery-mosaic { grid-template-columns: 1fr; } .gallery-mosaic .gallery-item--wide, .gallery-mosaic .gallery-item--tall { grid-column: auto; grid-row: auto; } }
+  </style>
+</head>
+<body>
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About us</a><a href="properties.html" class="nav-link">Explore Properties</a><a href="tours.html" class="nav-link">Property Tours</a><a href="ratings.html" class="nav-link">Ratings</a><a href="why-us.html" class="nav-link">Why us?</a><a href="gallery.html" class="nav-link is-active">Gallery</a><a href="testimonials.html" class="nav-link">Testimonials</a><a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions"><button class="hamburger" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button></div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav">
+      <a href="index.html" class="mobile-menu__link">Home</a><a href="about.html" class="mobile-menu__link">About us</a><a href="properties.html" class="mobile-menu__link">Explore Properties</a><a href="tours.html" class="mobile-menu__link">Property Tours</a><a href="ratings.html" class="mobile-menu__link">Ratings</a><a href="why-us.html" class="mobile-menu__link">Why us?</a><a href="gallery.html" class="mobile-menu__link">Gallery</a><a href="testimonials.html" class="mobile-menu__link">Testimonials</a><a href="contact.html" class="mobile-menu__link">Contact</a>
+    </nav>
+  </div>
+
+  <main style="padding-top: 7.5rem; background: var(--warm-bg);">
+    <section style="padding-bottom: 5rem;">
+      <div class="container">
+        <div class="section-header-split">
+          <div><span class="micro-label">Architectural Stills</span><h1 class="section-title">Property <span class="serif-italic">Gallery</span></h1></div>
+          <span class="gold-divider"></span>
+        </div>
+
+        <div class="locality-tabs" id="galTabs" style="margin-bottom: 2.5rem;">
+          <button class="locality-tab is-active" type="button" data-cat="all">All Stills</button>
+          <button class="locality-tab" type="button" data-cat="exteriors">Exteriors</button>
+          <button class="locality-tab" type="button" data-cat="interiors">Interiors</button>
+          <button class="locality-tab" type="button" data-cat="courtyards">Courtyards &amp; Pools</button>
+        </div>
+
+        <div class="gallery-mosaic" id="galleryGrid">
+          <button type="button" class="gallery-item gallery-item--wide" data-cat="exteriors courtyards" data-caption="The Canopy Villa — North Bengaluru">
+            <img src="assets/images/hero-villa.jpg" alt="Villa"><span class="gallery-caption-hover">The Canopy Villa &bull; North Bengaluru</span>
+          </button>
+          <button type="button" class="gallery-item" data-cat="interiors" data-caption="Minimalist Living Room — Whitefield">
+            <img src="assets/images/editorial-living.jpg" alt="Living"><span class="gallery-caption-hover">Minimalist Living Room &bull; Whitefield</span>
+          </button>
+          <button type="button" class="gallery-item gallery-item--tall" data-cat="exteriors" data-caption="Skyline Penthouse — Worli">
+            <img src="assets/images/video-worli.jpg" alt="Penthouse"><span class="gallery-caption-hover">Skyline Penthouse &bull; Worli</span>
+          </button>
+          <button type="button" class="gallery-item" data-cat="interiors courtyards" data-caption="Laterite Courtyard Estate — North Goa">
+            <img src="assets/images/video-goa.jpg" alt="Courtyard"><span class="gallery-caption-hover">Laterite Courtyard &bull; North Goa</span>
+          </button>
+          <button type="button" class="gallery-item" data-cat="exteriors courtyards" data-caption="Aravalli Pavilion — Gurugram">
+            <img src="assets/images/hero-estate.jpg" alt="Pavilion"><span class="gallery-caption-hover">Aravalli Pavilion &bull; Gurugram</span>
+          </button>
+          <button type="button" class="gallery-item" data-cat="interiors" data-caption="Aurelia Sky Terrace — Noida">
+            <img src="assets/images/prop-noida.jpg" alt="Terrace"><span class="gallery-caption-hover">Aurelia Sky Terrace &bull; Noida</span>
+          </button>
+          <button type="button" class="gallery-item" data-cat="exteriors courtyards" data-caption="Lutyens Courtyard House — New Delhi">
+            <img src="assets/images/prop-delhi.jpg" alt="Courtyard House"><span class="gallery-caption-hover">Lutyens Courtyard &bull; New Delhi</span>
+          </button>
+          <button type="button" class="gallery-item" data-cat="exteriors" data-caption="Double-Height Foyer — Jayanagar">
+            <img src="assets/images/why-us.jpg" alt="Foyer"><span class="gallery-caption-hover">Double-Height Foyer &bull; Jayanagar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="enquiry-cta">
+      <div class="enquiry-cta__inner">
+        <span class="micro-label">REGOLANDZ Visuals</span>
+        <h2 class="enquiry-cta__title">Want to see these homes <span class="serif-italic">in motion?</span></h2>
+        <p class="enquiry-cta__text">Every still in our gallery is paired with an unscripted 4K walkthrough and 100-point REGORATING.</p>
+        <div class="enquiry-cta__actions">
+          <a href="tours.html" class="btn-gold-solid">Watch Property Tours</a>
+          <a href="properties.html" class="btn-gold-outline">Explore Properties</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a><p>Real tours. Transparent reviews. Direct connections.</p></div>
+        <div><h4 class="footer-heading">Explore</h4><ul class="footer-links"><li><a href="properties.html">Explore Properties</a></li><li><a href="tours.html">Property Tours</a></li><li><a href="ratings.html">Ratings &amp; Reviews</a></li><li><a href="why-us.html">Why us?</a></li></ul></div>
+        <div><h4 class="footer-heading">Resources</h4><ul class="footer-links"><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#blogs">Blogs &amp; Journal</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="testimonials.html">Testimonials</a></li></ul></div>
+        <div><h4 class="footer-heading">Contact</h4><ul class="footer-links"><li><a href="tel:+919810045678">+91 98100 45678</a></li><li><a href="contact.html">Showcase Your Property</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 REGOLANDZ. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Property Gallery Viewer">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close Gallery">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous Image">&larr;</button>
+    <div class="lightbox-stage"><img id="lightboxImg" src="" alt=""><div class="lightbox-meta"><span id="lightboxCaption"></span><span id="lightboxCounter"></span></div></div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next Image">&rarr;</button>
+  </div>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabs = document.querySelectorAll('#galTabs .locality-tab');
+      const items = document.querySelectorAll('#galleryGrid .gallery-item');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const cat = tab.dataset.cat;
+          tabs.forEach((t) => t.classList.remove('is-active'));
+          tab.classList.add('is-active');
+          items.forEach((el) => { el.style.display = (cat === 'all' || el.dataset.cat.includes(cat)) ? '' : 'none'; });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

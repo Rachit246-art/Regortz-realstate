@@ -1,29 +1,92 @@
 /* ==========================================================================
-   SCROLL REVEALS, MAGNETIC CTAS & DYNAMIC GSAP
+   SLOW LUXURY PRELOADER, SCROLL REVEALS, 3D TILT & GSAP (ALL PAGES)
    ========================================================================== */
 function initAnimations() {
+  if (document.body.dataset.animInit) return;
+  document.body.dataset.animInit = '1';
+
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // IntersectionObserver for lightweight CSS reveals
-  const revealTargets = document.querySelectorAll('.reveal-up, .reveal-mask');
+  // 1. Luxury Preloader Curtain
+  if (!prefersReducedMotion) {
+    const loader = document.createElement('div');
+    loader.className = 'rego-preloader';
+    loader.innerHTML = '<img src="assets/logo.png" alt="REGOLANDZ." class="rego-preloader__logo"><div class="rego-preloader__line"></div>';
+    document.body.appendChild(loader);
+
+    const hideLoader = () => {
+      setTimeout(() => loader.classList.add('is-done'), 1500);
+    };
+    if (document.readyState === 'complete') hideLoader();
+    else window.addEventListener('load', hideLoader);
+    setTimeout(() => loader.classList.add('is-done'), 2400);
+
+    // Smooth Page Exit Transition on Internal .html Links
+    document.querySelectorAll('a[href$=".html"]').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || link.target === '_blank') return;
+        const href = link.getAttribute('href');
+        if (!href) return;
+        e.preventDefault();
+        document.body.classList.add('is-leaving');
+        setTimeout(() => { window.location.href = href; }, 380);
+      });
+    });
+  }
+
+  // 2. Slow Staggered Scroll Reveals Across All Pages
+  const revealSelectors = [
+    'section',
+    '.video-card',
+    '.regorated-card',
+    '.offer-card',
+    '.lifestyle-card',
+    '.gallery-item',
+    '.testimonial-card',
+    '.method-card',
+    '.detail-card',
+    '.about-stat-card',
+    '.faq-item',
+    '.journal-item',
+    '.journal-featured',
+    '.contact-info-card',
+    '.contact-form-card'
+  ].join(', ');
+
+  const targets = Array.from(document.querySelectorAll(revealSelectors));
   if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+    targets.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top > window.innerHeight * 0.92) {
+        el.classList.add('smooth-reveal');
+      }
+    });
+
     const observer = new IntersectionObserver(
       (entries, obs) => {
+        let batchIdx = 0;
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            obs.unobserve(entry.target);
+            const el = entry.target;
+            el.style.transitionDelay = `${Math.min(batchIdx * 90, 360)}ms`;
+            el.classList.add('is-shown');
+            batchIdx++;
+            obs.unobserve(el);
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
     );
-    revealTargets.forEach((el) => observer.observe(el));
-  } else {
-    revealTargets.forEach((el) => el.classList.add('is-visible'));
+
+    targets.forEach((el) => {
+      if (el.classList.contains('smooth-reveal')) observer.observe(el);
+    });
   }
 
-  // Hero Stats Count-Up & Staggered Transition
+  // Legacy reveal-up / reveal-mask support
+  document.querySelectorAll('.reveal-up, .reveal-mask').forEach((el) => el.classList.add('is-visible'));
+
+  // 3. Hero Stats Count-Up Transition
   const statsSection = document.querySelector('.hero-stats');
   if (statsSection && 'IntersectionObserver' in window) {
     const statNums = statsSection.querySelectorAll('.hero-stat__num');
@@ -33,38 +96,31 @@ function initAnimations() {
       if (!match) return;
       const [, prefix, numStr, suffix] = match;
       const target = parseInt(numStr.replace(/,/g, ''), 10);
-      const duration = 1600;
+      const duration = 1800;
       const start = performance.now();
-
       const step = (now) => {
         const progress = Math.min((now - start) / duration, 1);
         const eased = 1 - Math.pow(1 - progress, 3);
-        const current = Math.floor(eased * target);
-        el.textContent = `${prefix}${current.toLocaleString('en-IN')}${suffix}`;
+        el.textContent = `${prefix}${Math.floor(eased * target).toLocaleString('en-IN')}${suffix}`;
         if (progress < 1) requestAnimationFrame(step);
       };
       requestAnimationFrame(step);
     };
 
-    const statsObserver = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            statNums.forEach((numEl, idx) => {
-              setTimeout(() => animateCount(numEl), idx * 120);
-            });
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.25 }
-    );
-    statsObserver.observe(statsSection);
+    const statsObs = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          statNums.forEach((numEl, idx) => setTimeout(() => animateCount(numEl), idx * 140));
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.25 });
+    statsObs.observe(statsSection);
   }
 
   if (prefersReducedMotion) return;
 
-  // Subtle magnetic CTA & 3D tilt effects on desktop
+  // 4. Magnetic CTAs & 3D Spotlight Tilt on Desktop
   if (window.matchMedia('(pointer: fine)').matches) {
     document.querySelectorAll('.magnetic-btn').forEach((btn) => {
       btn.addEventListener('mousemove', (e) => {
@@ -73,95 +129,28 @@ function initAnimations() {
         const y = (e.clientY - rect.top - rect.height / 2) * 0.18;
         btn.style.transform = `translate(${x}px, ${y}px)`;
       });
-      btn.addEventListener('mouseleave', () => {
-        btn.style.transform = '';
-      });
+      btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
     });
 
-    const attach3DTilt = (selector, maxTilt = 6) => {
+    const attach3DTilt = (selector, maxTilt = 5) => {
       document.querySelectorAll(selector).forEach((el) => {
         el.addEventListener('mousemove', (e) => {
           const rect = el.getBoundingClientRect();
-          const px = (e.clientX - rect.left) / rect.width - 0.5;
-          const py = (e.clientY - rect.top) / rect.height - 0.5;
-          const rotateY = px * maxTilt * 2;
-          const rotateX = -py * maxTilt * 2;
-          el.style.transform = `perspective(1200px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateZ(6px)`;
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          el.style.setProperty('--spot-x', `${x}px`);
+          el.style.setProperty('--spot-y', `${y}px`);
+          const px = x / rect.width - 0.5;
+          const py = y / rect.height - 0.5;
+          el.style.transform = `perspective(1200px) rotateX(${(-py * maxTilt * 2).toFixed(2)}deg) rotateY(${(px * maxTilt * 2).toFixed(2)}deg) translateZ(6px)`;
         });
-        el.addEventListener('mouseleave', () => {
-          el.style.transform = '';
-        });
+        el.addEventListener('mouseleave', () => { el.style.transform = ''; });
       });
     };
 
-    attach3DTilt('.property-card, .offer-card, .video-card, .location-card, .journal-featured, .editorial-intro__visual', 5);
-    attach3DTilt('.hero__frame', 2);
+    attach3DTilt('.offer-card, .video-card, .regorated-card, .lifestyle-card, .testimonial-card, .journal-featured, .about-editorial__media', 4);
+    attach3DTilt('.hero__frame', 1.8);
   }
-
-  // Dynamically load GSAP + ScrollTrigger for hero entrance & parallax
-  const loadScript = (src) =>
-    new Promise((resolve, reject) => {
-      const s = document.createElement('script');
-      s.src = src;
-      s.defer = true;
-      s.onload = resolve;
-      s.onerror = reject;
-      document.head.appendChild(s);
-    });
-
-  loadScript('https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js')
-    .then(() => loadScript('https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js'))
-    .then(() => {
-      if (!window.gsap || !window.ScrollTrigger) return;
-      const { gsap, ScrollTrigger } = window;
-      gsap.registerPlugin(ScrollTrigger);
-
-      gsap.from('.hero__tagline, .hero__title, .hero__subtitle, .hero__ctas', {
-        y: 30,
-        opacity: 0,
-        duration: 1.05,
-        stagger: 0.14,
-        ease: 'power3.out',
-        clearProps: 'transform,opacity',
-      });
-
-      gsap.to('.hero-parallax', {
-        yPercent: 14,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: '.hero__frame',
-          start: 'top top',
-          end: 'bottom top',
-          scrub: true,
-        },
-      });
-
-      gsap.to('.parallax-img', {
-        yPercent: -8,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: '.editorial-intro__visual',
-          start: 'top bottom',
-          end: 'bottom top',
-          scrub: true,
-        },
-      });
-
-      gsap.from('.offer-card', {
-        y: 32,
-        opacity: 0,
-        duration: 0.85,
-        stagger: 0.16,
-        ease: 'power3.out',
-        clearProps: 'transform,opacity',
-        scrollTrigger: {
-          trigger: '.offer-grid',
-          start: 'top 82%',
-          once: true,
-        },
-      });
-    })
-    .catch(() => {
-      // Graceful fallback: CSS reveals handle visibility
-    });
 }
+
+document.addEventListener('DOMContentLoaded', initAnimations);

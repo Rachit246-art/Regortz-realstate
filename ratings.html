@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REGORATINGS &amp; Locality Reviews — REGOLANDZ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .ratings-hero .locality-tab { background: rgba(255,255,255,0.08); color: #fff; border-color: rgba(198,161,91,0.35); }
+    .ratings-hero .locality-tab.is-active { background: var(--gold); color: var(--navy-dark); border-color: var(--gold); }
+    .method-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 2.5rem; }
+    .method-card { background: var(--white); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 1.75rem; }
+    .method-card strong { font-family: var(--font-serif); font-size: 1.85rem; color: var(--gold); display: block; margin-bottom: 0.35rem; }
+    .method-card h3 { font-family: var(--font-serif); font-size: 1.3rem; color: var(--navy-deep); margin-bottom: 0.4rem; }
+    .method-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
+  </style>
+</head>
+<body>
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About us</a>
+        <a href="properties.html" class="nav-link">Explore Properties</a>
+        <a href="tours.html" class="nav-link">Property Tours</a>
+        <a href="ratings.html" class="nav-link is-active">Ratings</a>
+        <a href="why-us.html" class="nav-link">Why us?</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav">
+      <a href="index.html" class="mobile-menu__link">Home</a><a href="about.html" class="mobile-menu__link">About us</a><a href="properties.html" class="mobile-menu__link">Explore Properties</a><a href="tours.html" class="mobile-menu__link">Property Tours</a><a href="ratings.html" class="mobile-menu__link">Ratings</a><a href="why-us.html" class="mobile-menu__link">Why us?</a><a href="gallery.html" class="mobile-menu__link">Gallery</a><a href="testimonials.html" class="mobile-menu__link">Testimonials</a><a href="contact.html" class="mobile-menu__link">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="ratings-hero" style="padding-top: 7.5rem; padding-bottom: 5rem; background: var(--navy-deep); color: var(--white);">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="micro-label">Independent Assessment</span>
+            <h1 class="section-title" style="color:#fff;">Property &amp; Locality <span class="serif-italic">Ratings</span></h1>
+          </div>
+          <span class="gold-divider"></span>
+        </div>
+
+        <div class="locality-tabs" id="ratingTabs" style="margin-bottom: 2.5rem;">
+          <button class="locality-tab is-active" type="button" data-type="all">All Reviews</button>
+          <button class="locality-tab" type="button" data-type="property">Property Reviews</button>
+          <button class="locality-tab" type="button" data-type="locality">Locality Reviews</button>
+        </div>
+
+        <div class="regorated-grid" id="ratingGrid">
+          <a href="property-detail.html" class="regorated-card" data-type="property" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">#01 PROPERTY</span><span class="regorated-score"><strong>92</strong>/100</span></div>
+            <h3 class="regorated-card__title">Heritage Courtyard</h3>
+            <p class="regorated-card__loc">Jayanagar, Bengaluru</p>
+            <div class="review-bar"><i style="width:92%"></i></div>
+            <div class="regorated-card__meta"><span>Light 9.5</span><span>Build 9.2</span><span>Value 9.0</span></div>
+          </a>
+          <a href="property-detail.html" class="regorated-card" data-type="property" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">#02 PROPERTY</span><span class="regorated-score"><strong>89</strong>/100</span></div>
+            <h3 class="regorated-card__title">The Canopy Villa</h3>
+            <p class="regorated-card__loc">North Bengaluru</p>
+            <div class="review-bar"><i style="width:89%"></i></div>
+            <div class="regorated-card__meta"><span>Light 9.2</span><span>Build 9.0</span><span>Value 8.7</span></div>
+          </a>
+          <a href="property-detail.html" class="regorated-card" data-type="property" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">#03 PROPERTY</span><span class="regorated-score"><strong>88</strong>/100</span></div>
+            <h3 class="regorated-card__title">Skyline Terrace</h3>
+            <p class="regorated-card__loc">Whitefield, Bengaluru</p>
+            <div class="review-bar"><i style="width:88%"></i></div>
+            <div class="regorated-card__meta"><span>Light 9.1</span><span>Build 8.9</span><span>Value 8.5</span></div>
+          </a>
+          <a href="property-detail.html" class="regorated-card" data-type="property" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">#04 PROPERTY</span><span class="regorated-score"><strong>82</strong>/100</span></div>
+            <h3 class="regorated-card__title">Contemporary 4 BHK Villa</h3>
+            <p class="regorated-card__loc">Yelahanka, Bengaluru</p>
+            <div class="review-bar"><i style="width:82%"></i></div>
+            <div class="regorated-card__meta"><span>Light 9.0</span><span>Build 8.5</span><span>Value 8.0</span></div>
+          </a>
+          <a href="property-detail.html" class="regorated-card" data-type="locality" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">LOCALITY</span><span class="regorated-score"><strong>91</strong>/100</span></div>
+            <h3 class="regorated-card__title">Jayanagar</h3>
+            <p class="regorated-card__loc">Tree-lined avenues &amp; metro access</p>
+            <div class="review-bar"><i style="width:91%"></i></div>
+          </a>
+          <a href="property-detail.html" class="regorated-card" data-type="locality" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">LOCALITY</span><span class="regorated-score"><strong>88</strong>/100</span></div>
+            <h3 class="regorated-card__title">Whitefield</h3>
+            <p class="regorated-card__loc">IT corridor &amp; gated communities</p>
+            <div class="review-bar"><i style="width:88%"></i></div>
+          </a>
+          <a href="property-detail.html" class="regorated-card" data-type="locality" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">LOCALITY</span><span class="regorated-score"><strong>86</strong>/100</span></div>
+            <h3 class="regorated-card__title">Yelahanka</h3>
+            <p class="regorated-card__loc">Quiet airport corridor &amp; villas</p>
+            <div class="review-bar"><i style="width:86%"></i></div>
+          </a>
+          <a href="property-detail.html" class="regorated-card" data-type="locality" style="text-decoration:none;">
+            <div class="regorated-card__top"><span class="regorated-rank">LOCALITY</span><span class="regorated-score"><strong>85</strong>/100</span></div>
+            <h3 class="regorated-card__title">Sarjapur &amp; Hebbal</h3>
+            <p class="regorated-card__loc">High-growth residential corridors</p>
+            <div class="review-bar"><i style="width:85%"></i></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7-Category Scoring Breakdown -->
+    <section style="padding-block: clamp(4.5rem, 7vw, 6.5rem); background: var(--warm-bg);">
+      <div class="container">
+        <div class="offer-header">
+          <span class="offer-bracket">[ 100-POINT BENCHMARK ]</span>
+          <h2 class="section-title">How <span class="serif-italic">REGORATINGS</span> Work</h2>
+          <p class="offer-subtitle">Every property is audited in person across 7 weighted assessment categories.</p>
+        </div>
+        <div class="method-grid">
+          <div class="method-card"><strong>20 Pts</strong><h3>Location &amp; Surroundings</h3><p>Street greenery, acoustic quietness, and immediate neighborhood quality.</p></div>
+          <div class="method-card"><strong>15 Pts</strong><h3>Connectivity</h3><p>Metro proximity, arterial roads, schools, and hospital commute times.</p></div>
+          <div class="method-card"><strong>15 Pts</strong><h3>Value for Money</h3><p>Price per sq.ft benchmarked against comparable micro-market transactions.</p></div>
+          <div class="method-card"><strong>15 Pts</strong><h3>Property Condition</h3><p>Structural finish, damp proofing, fixtures, and long-term maintenance.</p></div>
+          <div class="method-card"><strong>15 Pts</strong><h3>Neighbourhood &amp; Lifestyle</h3><p>Walkability, parks, retail access, and community vibrancy.</p></div>
+          <div class="method-card"><strong>10 Pts</strong><h3>Layout &amp; Ventilation</h3><p>Natural daylight orientation, cross-ventilation, and zero dead space.</p></div>
+          <div class="method-card"><strong>10 Pts</strong><h3>Amenities &amp; Utilities</h3><p>Water security, power backup, parking, and security infrastructure.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="brand-logo"><img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38"></a><p>Real tours. Transparent reviews. Direct connections.</p></div>
+        <div><h4 class="footer-heading">Explore</h4><ul class="footer-links"><li><a href="properties.html">Explore Properties</a></li><li><a href="tours.html">Property Tours</a></li><li><a href="ratings.html">Ratings &amp; Reviews</a></li><li><a href="why-us.html">Why us?</a></li></ul></div>
+        <div><h4 class="footer-heading">Resources</h4><ul class="footer-links"><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#blogs">Blogs &amp; Journal</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="testimonials.html">Testimonials</a></li></ul></div>
+        <div><h4 class="footer-heading">Contact</h4><ul class="footer-links"><li><a href="tel:+919810045678">+91 98100 45678</a></li><li><a href="contact.html">Showcase Your Property</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 REGOLANDZ. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof initNavigation === 'function') initNavigation();
+      const tabs = document.querySelectorAll('#ratingTabs .locality-tab');
+      const cards = document.querySelectorAll('#ratingGrid .regorated-card');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const type = tab.dataset.type;
+          tabs.forEach((t) => t.classList.remove('is-active'));
+          tab.classList.add('is-active');
+          cards.forEach((c) => { c.style.display = (type === 'all' || c.dataset.type === type) ? '' : 'none'; });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

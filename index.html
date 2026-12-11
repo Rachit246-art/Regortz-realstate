@@ -3,47 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>REGORTZ ESTATES — Luxury Indian Real Estate &amp; Property Films</title>
-  <meta name="description" content="Exceptional properties. Honest perspectives. Discover curated luxury residences across New Delhi, Gurugram, Noida, Mumbai, Bengaluru, and Goa through cinematic property films.">
+  <title>REGOLANDZ. — Real Tours. Transparent Reviews. Direct Connections.</title>
+  <meta name="description" content="Discover real estate differently with REGOLANDZ. Watch real property tours, explore REGORATED homes and localities, and connect directly.">
 
-  <!-- Preconnect & Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-  <!-- Scroll Progress Indicator -->
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress__bar" id="scrollProgressBar"></div>
   </div>
 
-  <!-- 2. HEADER & NAVIGATION -->
+  <!-- HEADER & NAVIGATION -->
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
-      <a href="#home" class="brand-logo" aria-label="Regortz Estates Home">
-        <span class="brand-logo__mark">R</span>
-        <span class="brand-logo__text">
-          <span class="brand-logo__name">Regortz</span>
-          <span class="brand-logo__sub">Private Estates</span>
-        </span>
+      <a href="#home" class="brand-logo" aria-label="REGOLANDZ Home">
+        <img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38">
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <a href="#home" class="nav-link is-active">Home</a>
-        <a href="#properties" class="nav-link">Properties</a>
-        <a href="#video-reviews" class="nav-link">Video Reviews</a>
-        <a href="#locations" class="nav-link">Locations</a>
-        <a href="#about" class="nav-link">About Us</a>
+        <a href="about.html" class="nav-link">About us</a>
+
+        <div class="nav-dropdown">
+          <a href="properties.html" class="nav-link">Explore Properties <span class="nav-caret">&#9662;</span></a>
+          <div class="nav-dropdown__menu">
+            <a href="properties.html">Buy Properties</a>
+            <a href="properties.html">Rent Properties</a>
+            <a href="properties.html">Apartments</a>
+            <a href="properties.html">Villas</a>
+            <a href="properties.html">Independent Houses</a>
+            <a href="properties.html">Plots &amp; Lands</a>
+            <a href="properties.html">Commercial Properties</a>
+            <a href="properties.html">Luxury Properties</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <a href="tours.html" class="nav-link">Property Tours <span class="nav-caret">&#9662;</span></a>
+          <div class="nav-dropdown__menu">
+            <a href="tours.html">Property Tours</a>
+            <a href="tours.html">Luxury Home Tours</a>
+            <a href="tours.html">Shorts &amp; Reels</a>
+            <a href="tours.html">Real Estate Conversations</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <a href="ratings.html" class="nav-link">Ratings <span class="nav-caret">&#9662;</span></a>
+          <div class="nav-dropdown__menu">
+            <a href="ratings.html">Property Reviews</a>
+            <a href="ratings.html">Locality Reviews</a>
+          </div>
+        </div>
+
+        <a href="why-us.html" class="nav-link">Why us?</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <a href="tel:+919810045678" class="header-phone">+91 98100 45678</a>
-        <a href="#enquiry" class="btn-navy-solid magnetic-btn">Enquire Now &rarr;</a>
         <button class="hamburger" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileMenu">
           <span></span>
           <span></span>
@@ -57,573 +82,477 @@
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <nav class="mobile-menu__nav" aria-label="Mobile Navigation">
       <a href="#home" class="mobile-menu__link">Home</a>
-      <a href="#properties" class="mobile-menu__link">Properties</a>
-      <a href="#video-reviews" class="mobile-menu__link">Video Reviews</a>
-      <a href="#locations" class="mobile-menu__link">Locations</a>
-      <a href="#about" class="mobile-menu__link">About Us</a>
+      <a href="about.html" class="mobile-menu__link">About us</a>
+      <a href="properties.html" class="mobile-menu__link">Explore Properties</a>
+      <a href="tours.html" class="mobile-menu__link">Property Tours</a>
+      <a href="ratings.html" class="mobile-menu__link">Ratings</a>
+      <a href="why-us.html" class="mobile-menu__link">Why us?</a>
+      <a href="gallery.html" class="mobile-menu__link">Gallery</a>
+      <a href="testimonials.html" class="mobile-menu__link">Testimonials</a>
+      <a href="contact.html" class="mobile-menu__link">Contact</a>
     </nav>
     <div class="mobile-menu__footer">
       <a href="tel:+919810045678">+91 98100 45678</a>
-      <a href="#enquiry" class="btn-gold-outline">Enquire Now</a>
+      <a href="#contact" class="btn-gold-outline">Showcase Your Property</a>
     </div>
   </div>
 
   <main>
-    <!-- 3. HERO SECTION — FRAMED CINEMATIC CARD + DEEP NAVY STATS BAND -->
+    <!-- 1. HERO BANNER WITH SEARCH TAB -->
     <section class="hero-wrapper" id="home">
       <div class="hero">
         <div class="hero__frame" id="heroSlider">
           <div class="hero__slides">
-            <!-- Slide 1 -->
             <div class="hero__slide is-active">
               <div class="hero__media hero-parallax">
-                <video
-                  class="hero__video"
-                  autoplay
-                  muted
-                  loop
-                  playsinline
-                  preload="metadata"
-                  poster="assets/images/hero-villa.jpg"
-                >
+                <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-villa.jpg">
                   <source src="https://assets.mixkit.co/videos/preview/mixkit-real-estate-agent-showing-a-luxury-house-43063-large.mp4" type="video/mp4">
                 </video>
               </div>
               <div class="hero__overlay" aria-hidden="true"></div>
               <div class="hero__content">
                 <div class="hero__text">
-                  <span class="micro-label hero__tagline">Architectural Cinema &amp; Private Advisory</span>
+                  <span class="micro-label hero__tagline">DISCOVER REAL ESTATE DIFFERENTLY</span>
                   <h1 class="hero__title">
-                    Discover <span class="serif-italic">Spaces.</span><br>
-                    Experience <span class="serif-italic">Living.</span>
+                    Your next home deserves more than <span class="serif-italic">photographs.</span>
                   </h1>
                   <p class="hero__subtitle">
-                    Exceptional properties. Honest perspectives. A new way to discover your next address across India&rsquo;s most coveted neighborhoods.
+                    Real tours. Transparent reviews. Direct connections.
                   </p>
-                  <div class="hero__ctas">
-                    <a href="#properties" class="btn-gold-solid magnetic-btn">Explore Properties</a>
-                    <a href="#video-reviews" class="btn-gold-outline magnetic-btn">Watch Property Films</a>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            <!-- Slide 2 -->
-            <div class="hero__slide">
-              <div class="hero__media hero-parallax">
-                <video
-                  class="hero__video"
-                  autoplay
-                  muted
-                  loop
-                  playsinline
-                  preload="metadata"
-                  poster="assets/images/hero-penthouse.jpg"
-                >
-                  <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-showing-a-modern-apartment-living-room-43059-large.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="hero__overlay" aria-hidden="true"></div>
-              <div class="hero__content">
-                <div class="hero__text">
-                  <span class="micro-label hero__tagline">Gurugram &bull; Mumbai &bull; Noida</span>
-                  <h2 class="hero__title">
-                    Curated <span class="serif-italic">Penthouses.</span><br>
-                    Elevated <span class="serif-italic">Horizons.</span>
-                  </h2>
-                  <p class="hero__subtitle">
-                    Private sky villas and duplexes documented through unhurried, cinema-grade walkthroughs.
-                  </p>
-                  <div class="hero__ctas">
-                    <a href="#properties" class="btn-gold-solid magnetic-btn">View Penthouses</a>
-                    <a href="#video-reviews" class="btn-gold-outline magnetic-btn">Watch Film Reviews</a>
-                  </div>
-                </div>
-              </div>
-            </div>
+                  <!-- Hero Search Bar -->
+                  <form class="hero-search" id="heroSearchForm" role="search">
+                    <span class="hero-search__icon" aria-hidden="true">&#128269;</span>
+                    <input type="text" id="heroSearchInput" placeholder="Search locality, property or budget" aria-label="Search locality, property or budget">
+                    <button type="submit" class="hero-search__btn">Search</button>
+                  </form>
 
-            <!-- Slide 3 -->
-            <div class="hero__slide">
-              <div class="hero__media hero-parallax">
-                <video
-                  class="hero__video"
-                  autoplay
-                  muted
-                  loop
-                  playsinline
-                  preload="metadata"
-                  poster="assets/images/hero-estate.jpg"
-                >
-                  <source src="https://assets.mixkit.co/videos/preview/mixkit-man-walking-through-a-modern-house-43060-large.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="hero__overlay" aria-hidden="true"></div>
-              <div class="hero__content">
-                <div class="hero__text">
-                  <span class="micro-label hero__tagline">New Delhi &bull; Bengaluru &bull; Goa</span>
-                  <h2 class="hero__title">
-                    Timeless <span class="serif-italic">Estates.</span><br>
-                    Honest <span class="serif-italic">Perspectives.</span>
-                  </h2>
-                  <p class="hero__subtitle">
-                    Architectural critiques, natural light studies, and transparent advisory for discerning homeowners.
-                  </p>
                   <div class="hero__ctas">
-                    <a href="#locations" class="btn-gold-solid magnetic-btn">Explore Locations</a>
-                    <a href="#enquiry" class="btn-gold-outline magnetic-btn">Book Private Viewing</a>
+                    <a href="#explore-properties" class="btn-gold-solid magnetic-btn">Explore Properties</a>
+                    <a href="#property-tours" class="btn-gold-outline magnetic-btn">Watch Tours</a>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-
-          <!-- Slider Controls -->
-          <div class="hero__controls" aria-label="Hero Slide Controls">
-            <div class="hero__dots" role="tablist" aria-label="Select slide">
-              <button class="hero__dot is-active" type="button" aria-label="Slide 1" data-slide="0"></button>
-              <button class="hero__dot" type="button" aria-label="Slide 2" data-slide="1"></button>
-              <button class="hero__dot" type="button" aria-label="Slide 3" data-slide="2"></button>
-            </div>
-            <button class="hero__arrow-btn" type="button" id="heroPrev" aria-label="Previous slide">&larr;</button>
-            <button class="hero__arrow-btn" type="button" id="heroNext" aria-label="Next slide">&rarr;</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Deep Navy 4-Column Stats Band -->
-      <div class="hero-stats">
-        <div class="hero-stat reveal-up">
-          <div class="hero-stat__num">120+</div>
-          <div class="hero-stat__label">Property Films</div>
-          <p class="hero-stat__desc">Cinema-grade walkthroughs capturing natural light, proportions, and neighborhood context.</p>
-        </div>
-        <div class="hero-stat reveal-up">
-          <div class="hero-stat__num">&#8377;2,400 Cr+</div>
-          <div class="hero-stat__label">Portfolio Represented</div>
-          <p class="hero-stat__desc">Curated villas, sky penthouses, and designer residences across India&rsquo;s prime corridors.</p>
-        </div>
-        <div class="hero-stat reveal-up">
-          <div class="hero-stat__num">6 Cities</div>
-          <div class="hero-stat__label">Prime Markets</div>
-          <p class="hero-stat__desc">Dedicated advisory in New Delhi, Gurugram, Noida, Mumbai, Bengaluru, and Goa.</p>
-        </div>
-        <div class="hero-stat reveal-up">
-          <div class="hero-stat__num">100%</div>
-          <div class="hero-stat__label">Verified Walkthroughs</div>
-          <p class="hero-stat__desc">Honest, unscripted architectural critiques with transparent title and market insights.</p>
         </div>
       </div>
     </section>
 
-    <!-- 4. PROPERTY DISCOVERY SECTION — ASYMMETRIC SHOWCASE -->
-    <section class="properties-section" id="properties">
+    <!-- 2. TRENDING PROPERTY TOURS -->
+    <section class="tours-section" id="property-tours">
       <div class="container">
         <div class="section-header-split reveal-up">
           <div>
-            <span class="micro-label">Curated Portfolio</span>
-            <h2 class="section-title">Signature <span class="serif-italic">Residences</span></h2>
+            <span class="micro-label">Video Walkthroughs</span>
+            <h2 class="section-title">Trending <span class="serif-italic">Property Tours</span></h2>
+          </div>
+          <a href="property-detail.html" class="read-more">View Full Report <span>&rarr;</span></a>
+        </div>
+
+        <div class="tours-grid">
+          <article class="video-card reveal-up" data-video-id="8B9OaGMvxaU" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/hero-estate.jpg" alt="Luxury villa in North Bengaluru" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 08:24</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Luxury Villa</h3>
+              <p class="tour-card__loc">North Bengaluru</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;3.25 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>89/100</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal-up" data-video-id="M7lc1UVf-VE" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/prop-noida.jpg" alt="Premium apartment in Whitefield" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 05:48</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Premium Apartment</h3>
+              <p class="tour-card__loc">Whitefield</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;1.45 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>84/100</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal-up" data-video-id="ysz5S6PUM-U" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/prop-delhi.jpg" alt="Independent House in Jayanagar" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 07:12</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Independent House</h3>
+              <p class="tour-card__loc">Jayanagar</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;4.10 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>92/100</strong></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPLORE BY LIFESTYLE -->
+    <section class="lifestyle-section" id="explore-properties">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="micro-label">Categories</span>
+            <h2 class="section-title">Explore by <span class="serif-italic">Lifestyle</span></h2>
           </div>
           <span class="gold-divider"></span>
         </div>
 
-        <!-- 3-Column Property Grid -->
-        <div class="property-asymmetric" id="propertyGrid">
-          <!-- Card 1 -->
-          <article class="property-card property-card--secondary reveal-up" data-intent="buy" data-city="Gurugram" data-type="Villa" data-budget="above-30">
-            <div class="property-card__media">
-              <img
-                src="assets/images/hero-estate.jpg"
-                alt="Luxury Villa in DLF Camellias, Gurugram"
-                loading="lazy"
-                decoding="async"
-                width="1200"
-                height="825"
-              >
-              <span class="property-card__badge">Featured Villa</span>
-              <span class="property-card__rating"><strong>9.4</strong>/10</span>
-            </div>
-            <div class="property-card__body">
-              <div class="property-card__top">
-                <div>
-                  <p class="property-card__location">Golf Course Road, Gurugram</p>
-                  <h3 class="property-card__title">The Aravalli Pavilion Villa</h3>
-                </div>
-                <span class="property-card__price">&#8377;42.5 Cr</span>
-              </div>
-              <p class="property-card__review">&ldquo;Exceptional double-height living and golf-course frontage; ideal for private entertaining.&rdquo;</p>
-              <div class="property-card__specs">
-                <span>5 Bedrooms</span>
-                <span>6 Bathrooms</span>
-                <span>11,400 Sq. Ft.</span>
-              </div>
-              <a href="#video-reviews" class="property-card__cta">
-                Watch Review <span class="property-card__arrow">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="property-card property-card--secondary reveal-up" data-intent="buy" data-city="Noida" data-type="Penthouse" data-budget="15-30">
-              <div class="property-card__media">
-                <img
-                  src="assets/images/prop-noida.jpg"
-                  alt="Modern Penthouse in Sector 44, Noida"
-                  loading="lazy"
-                  decoding="async"
-                  width="900"
-                  height="506"
-                >
-                <span class="property-card__badge">Sky Penthouse</span>
-                <span class="property-card__rating"><strong>9.1</strong>/10</span>
-              </div>
-              <div class="property-card__body">
-                <div class="property-card__top">
-                  <div>
-                    <p class="property-card__location">Sector 44, Noida</p>
-                    <h3 class="property-card__title">Aurelia Sky Penthouse</h3>
-                  </div>
-                  <span class="property-card__price">&#8377;18.2 Cr</span>
-                </div>
-                <p class="property-card__review">&ldquo;Panoramic skyline views with strong acoustic insulation and generous terrace proportions.&rdquo;</p>
-                <div class="property-card__specs">
-                  <span>4 Beds</span>
-                  <span>5 Baths</span>
-                  <span>6,200 Sq. Ft.</span>
-                </div>
-                <a href="#video-reviews" class="property-card__cta">
-                  Watch Review <span class="property-card__arrow">&rarr;</span>
-                </a>
-              </div>
-            </article>
-
-            <article class="property-card property-card--secondary reveal-up" data-intent="rent" data-city="New Delhi" data-type="Residence" data-budget="under-15">
-              <div class="property-card__media">
-                <img
-                  src="assets/images/prop-delhi.jpg"
-                  alt="Designer Residence in Jor Bagh, New Delhi"
-                  loading="lazy"
-                  decoding="async"
-                  width="900"
-                  height="506"
-                >
-                <span class="property-card__badge">Designer Residence</span>
-                <span class="property-card__rating"><strong>9.3</strong>/10</span>
-              </div>
-              <div class="property-card__body">
-                <div class="property-card__top">
-                  <div>
-                    <p class="property-card__location">Jor Bagh, New Delhi</p>
-                    <h3 class="property-card__title">The Lutyens Courtyard House</h3>
-                  </div>
-                  <span class="property-card__price">&#8377;14.8 Cr</span>
-                </div>
-                <p class="property-card__review">&ldquo;Rare central courtyard light and heritage-grade stone craftsmanship in Jor Bagh.&rdquo;</p>
-                <div class="property-card__specs">
-                  <span>4 Beds</span>
-                  <span>4 Baths</span>
-                  <span>4,850 Sq. Ft.</span>
-                </div>
-                <a href="#video-reviews" class="property-card__cta">
-                  Watch Review <span class="property-card__arrow">&rarr;</span>
-                </a>
-              </div>
-            </article>
+        <div class="lifestyle-grid">
+          <a href="#property-tours" class="lifestyle-card reveal-up">
+            <span class="lifestyle-card__icon" aria-hidden="true">&#127968;</span>
+            <h3>Villas</h3>
+          </a>
+          <a href="#property-tours" class="lifestyle-card reveal-up">
+            <span class="lifestyle-card__icon" aria-hidden="true">&#127970;</span>
+            <h3>Apartments</h3>
+          </a>
+          <a href="#property-tours" class="lifestyle-card reveal-up">
+            <span class="lifestyle-card__icon" aria-hidden="true">&#127794;</span>
+            <h3>Plots</h3>
+          </a>
+          <a href="#property-tours" class="lifestyle-card reveal-up">
+            <span class="lifestyle-card__icon" aria-hidden="true">&#128142;</span>
+            <h3>Luxury</h3>
+          </a>
+          <a href="#property-tours" class="lifestyle-card reveal-up">
+            <span class="lifestyle-card__icon" aria-hidden="true">&#128273;</span>
+            <h3>Rentals</h3>
+          </a>
+          <a href="#property-tours" class="lifestyle-card reveal-up">
+            <span class="lifestyle-card__icon" aria-hidden="true">&#127978;</span>
+            <h3>Commercial</h3>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- 4B. WHAT WE OFFER — CURATED SERVICES -->
-    <section class="offer-section" id="services">
+    <!-- 4. TOP REGORATED PROPERTIES — AUTO-SLIDING SHOWCASE -->
+    <section class="regorated-showcase" id="ratings">
+      <div class="regorated-showcase__bg" id="regoratedBg"></div>
+      <div class="regorated-showcase__scrim" aria-hidden="true"></div>
+
+      <div class="container regorated-showcase__inner">
+        <div class="regorated-showcase__step">
+          <span class="regorated-step-line"></span>
+          <span class="regorated-step-num" id="regoratedStep">01</span>
+          <span class="regorated-step-line"></span>
+        </div>
+
+        <div class="regorated-showcase__copy">
+          <span class="micro-label">Transparent Benchmarks</span>
+          <h2 class="section-title" style="color: #fff;">Top <span class="serif-italic">REGORATED</span> Properties</h2>
+          <h3 class="regorated-showcase__name" id="regoratedName">The Canopy Villa &mdash; North Bengaluru</h3>
+          <p class="regorated-showcase__desc" id="regoratedDesc">
+            Scored 92/100 for double-height natural light, build quality, and serene green frontage.
+          </p>
+          <div class="regorated-showcase__score" id="regoratedScore">92<span>/100</span></div>
+          <div class="review-bar regorated-showcase__bar"><i id="regoratedBar" style="width: 92%"></i></div>
+        </div>
+
+        <div class="regorated-showcase__card video-card" id="regoratedVideoCard" data-video-id="8B9OaGMvxaU" role="button" tabindex="0" aria-label="Watch Property Review Video">
+          <img id="regoratedCardImg" src="assets/images/hero-estate.jpg" alt="The Canopy Villa" loading="lazy">
+          <button class="play-btn" type="button" aria-label="Play Property Review">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="regorated-showcase__dots" id="regoratedDots" aria-label="REGORATED Property Slides">
+        <button class="regorated-dot is-active" type="button" data-idx="0" aria-label="Slide 1"></button>
+        <button class="regorated-dot" type="button" data-idx="1" aria-label="Slide 2"></button>
+        <button class="regorated-dot" type="button" data-idx="2" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- 4B. EXPLORE LOCALITIES — INTERACTIVE FILTER & PROPERTY VIDEOS -->
+    <section class="locations-section" id="localities">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="micro-label">Locality Reviews</span>
+            <h2 class="section-title">Explore <span class="serif-italic">Localities</span></h2>
+          </div>
+          <span class="gold-divider"></span>
+        </div>
+
+        <div class="locality-tabs" id="localityTabs" role="tablist" aria-label="Filter Property Videos by Locality">
+          <button class="locality-tab is-active" type="button" data-locality="all">All Localities</button>
+          <button class="locality-tab" type="button" data-locality="Whitefield">Whitefield</button>
+          <button class="locality-tab" type="button" data-locality="Yelahanka">Yelahanka</button>
+          <button class="locality-tab" type="button" data-locality="Jayanagar">Jayanagar</button>
+          <button class="locality-tab" type="button" data-locality="Sarjapur">Sarjapur</button>
+          <button class="locality-tab" type="button" data-locality="Hebbal">Hebbal</button>
+        </div>
+
+        <div class="tours-grid" id="localityVideoGrid">
+          <article class="video-card reveal-up" data-locality="Whitefield" data-video-id="M7lc1UVf-VE" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/prop-noida.jpg" alt="Skyline Terrace in Whitefield" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 05:48</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Skyline Terrace</h3>
+              <p class="tour-card__loc">Whitefield</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;1.45 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>88/100</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal-up" data-locality="Yelahanka" data-video-id="8B9OaGMvxaU" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/hero-estate.jpg" alt="The Canopy Villa in Yelahanka" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 08:24</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">The Canopy Villa</h3>
+              <p class="tour-card__loc">Yelahanka</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;3.25 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>90/100</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal-up" data-locality="Jayanagar" data-video-id="ysz5S6PUM-U" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/prop-delhi.jpg" alt="Heritage Courtyard in Jayanagar" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 07:12</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Heritage Courtyard</h3>
+              <p class="tour-card__loc">Jayanagar</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;4.10 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>92/100</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal-up" data-locality="Sarjapur" data-video-id="8B9OaGMvxaU" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/loc-gurugram.jpg" alt="Lakeview Villa in Sarjapur" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 06:35</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Lakeview Villa</h3>
+              <p class="tour-card__loc">Sarjapur</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;2.80 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>85/100</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal-up" data-locality="Hebbal" data-video-id="M7lc1UVf-VE" role="button" tabindex="0">
+            <div class="video-card__thumb">
+              <img src="assets/images/loc-goa.jpg" alt="Parkside Residence in Hebbal" loading="lazy" width="900" height="560">
+              <div class="video-card__scrim"></div>
+              <span class="tour-duration">&#9654; 06:10</span>
+              <button class="play-btn" type="button" aria-label="Play Tour">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              </button>
+            </div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Parkside Residence</h3>
+              <p class="tour-card__loc">Hebbal</p>
+              <div class="tour-card__footer">
+                <span class="tour-card__price">&#8377;2.15 Cr</span>
+                <span class="tour-card__rating">REGORATING <strong>87/100</strong></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT US & WHY US (Editorial Split + 3 Stat Cards) -->
+    <section class="about-editorial" id="why-us">
+      <div class="container">
+        <div class="about-editorial__grid" id="about">
+          <div class="about-editorial__media reveal-up">
+            <img src="assets/images/why-us.jpg" alt="REGOLANDZ Architectural Review" loading="lazy" width="900" height="750">
+            <div class="about-editorial__pill">
+              <strong>India&rsquo;s Video-First</strong>
+              <span>Property Rating Platform</span>
+            </div>
+          </div>
+
+          <div class="about-editorial__content reveal-up">
+            <span class="offer-bracket">[ ABOUT US ]</span>
+            <h2 class="section-title">
+              Toured with Honesty.<br>
+              <span class="serif-italic">Rated with Precision.</span>
+            </h2>
+            <p class="about-editorial__text">
+              REGOLANDZ was built on a simple conviction: your next home deserves more than staged photographs. We tour properties in person, document every detail on film, and connect you directly with verified owners.
+            </p>
+            <h3 class="about-editorial__subhead">Our Vision</h3>
+            <p class="about-editorial__text">
+              To bring complete transparency to Indian real estate through unscripted video walkthroughs and our objective 100-point REGORATING benchmark.
+            </p>
+
+            <div class="about-stats">
+              <div class="about-stat-card">
+                <strong>120+</strong>
+                <span>VIDEO TOURS</span>
+              </div>
+              <div class="about-stat-card">
+                <strong>100-Pt</strong>
+                <span>REGORATING</span>
+              </div>
+              <div class="about-stat-card">
+                <strong>100%</strong>
+                <span>VERIFIED HOMES</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GALLERY & TESTIMONIALS -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="micro-label">Visual Showcase</span>
+            <h2 class="section-title">Property <span class="serif-italic">Gallery</span></h2>
+          </div>
+          <span class="gold-divider"></span>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item reveal-up" data-caption="The Canopy Villa — North Bengaluru">
+            <img src="assets/images/hero-villa.jpg" alt="The Canopy Villa Exterior" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-caption="Minimalist Living Room — Whitefield">
+            <img src="assets/images/editorial-living.jpg" alt="Minimalist Living Room" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-caption="Skyline Penthouse — Worli">
+            <img src="assets/images/video-worli.jpg" alt="Skyline Penthouse View" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-caption="Laterite Courtyard Estate — North Goa">
+            <img src="assets/images/video-goa.jpg" alt="Courtyard Villa" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-caption="Aravalli Pavilion — Gurugram">
+            <img src="assets/images/hero-estate.jpg" alt="Aravalli Pavilion" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-caption="Aurelia Sky Terrace — Noida">
+            <img src="assets/images/prop-noida.jpg" alt="Aurelia Sky Terrace" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-caption="Lutyens Courtyard House — New Delhi">
+            <img src="assets/images/prop-delhi.jpg" alt="Lutyens Courtyard House" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-caption="Double-Height Foyer — Jayanagar">
+            <img src="assets/images/why-us.jpg" alt="Double-Height Foyer" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section" id="testimonials">
       <div class="container">
         <div class="offer-header reveal-up">
-          <span class="offer-bracket">[ WHAT WE OFFER ]</span>
-          <h2 class="section-title">What We <span class="serif-italic">Offer</span></h2>
-          <p class="offer-subtitle">
-            Each service is a dedicated pillar of private real estate advisory, designed to provide a tailored, transparent experience.
-          </p>
+          <span class="offer-bracket">[ TESTIMONIALS ]</span>
+          <h2 class="section-title">What Buyers <span class="serif-italic">Say</span></h2>
         </div>
-
-        <div class="offer-grid">
-          <article class="offer-card reveal-up">
-            <div class="offer-card__media">
-              <img
-                src="assets/images/prop-delhi.jpg"
-                alt="Curated Luxury Residences"
-                loading="lazy"
-                decoding="async"
-                width="900"
-                height="600"
-              >
-            </div>
-            <div class="offer-card__body">
-              <div class="offer-card__icon icon-3d" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-                  <defs>
-                    <linearGradient id="gold3d1" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#DCC28F"/>
-                      <stop offset="100%" stop-color="#9A7838"/>
-                    </linearGradient>
-                  </defs>
-                  <path d="M16 3L29 12V28H20V19H12V28H3V12L16 3Z" fill="url(#gold3d1)" fill-opacity="0.18" stroke="url(#gold3d1)" stroke-width="1.6" stroke-linejoin="round"/>
-                  <path d="M16 3V12M3 12L16 18L29 12" stroke="url(#gold3d1)" stroke-width="1.2" stroke-opacity="0.7"/>
-                </svg>
-              </div>
-              <h3 class="offer-card__title">Unfiltered Property Reviews</h3>
-              <p class="offer-card__desc">
-                Every residence is personally toured, critiqued, and rated out of 10 across architecture, light, privacy, and value.
-              </p>
-              <a href="#properties" class="offer-card__link">
-                View Rated Homes <span>&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="offer-card reveal-up">
-            <div class="offer-card__media">
-              <img
-                src="assets/images/offer-films.jpg"
-                alt="Cinematic Property Films"
-                loading="lazy"
-                decoding="async"
-                width="900"
-                height="600"
-              >
-            </div>
-            <div class="offer-card__body">
-              <div class="offer-card__icon icon-3d" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-                  <defs>
-                    <linearGradient id="gold3d2" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#DCC28F"/>
-                      <stop offset="100%" stop-color="#9A7838"/>
-                    </linearGradient>
-                  </defs>
-                  <rect x="3" y="6" width="26" height="20" rx="4" fill="url(#gold3d2)" fill-opacity="0.18" stroke="url(#gold3d2)" stroke-width="1.6"/>
-                  <polygon points="13,11 22,16 13,21" fill="url(#gold3d2)"/>
-                </svg>
-              </div>
-              <h3 class="offer-card__title">Cinematic Video Walkthroughs</h3>
-              <p class="offer-card__desc">
-                Full-length, unscripted video tours where our founder walks you through every room, view, and neighborhood detail.
-              </p>
-              <a href="#video-reviews" class="offer-card__link">
-                Watch Video Reviews <span>&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="offer-card offer-card--elevated reveal-up">
-            <div class="offer-card__media">
-              <img
-                src="assets/images/editorial-living.jpg"
-                alt="Private Wealth Real Estate Advisory"
-                loading="lazy"
-                decoding="async"
-                width="900"
-                height="600"
-              >
-            </div>
-            <div class="offer-card__body">
-              <div class="offer-card__icon icon-3d" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-                  <defs>
-                    <linearGradient id="gold3d3" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#DCC28F"/>
-                      <stop offset="100%" stop-color="#9A7838"/>
-                    </linearGradient>
-                  </defs>
-                  <path d="M16 3L20 11L29 12.3L22.5 18.6L24 27.5L16 23.3L8 27.5L9.5 18.6L3 12.3L12 11L16 3Z" fill="url(#gold3d3)" fill-opacity="0.18" stroke="url(#gold3d3)" stroke-width="1.6" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <h3 class="offer-card__title">Parameter-Based Ratings</h3>
-              <p class="offer-card__desc">
-                Transparent 10-point scorecards covering build quality, natural light, acoustic privacy, and long-term appreciation.
-              </p>
-              <a href="#enquiry" class="offer-card__link">
-                Request Dossier <span>&rarr;</span>
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. BRAND INTRODUCTION — EDITORIAL DESIGN -->
-    <section class="editorial-intro" id="about">
-      <div class="container">
-        <div class="editorial-intro__grid">
-          <div class="editorial-intro__left reveal-up">
-            <span class="editorial-intro__num">02 &mdash; PHILOSOPHY</span>
-            <h2 class="editorial-intro__heading">
-              Real estate is more than property.<br>
-              It&rsquo;s about finding your <span class="serif-italic">place in the world.</span>
-            </h2>
-            <span class="gold-divider"></span>
-            <div class="editorial-intro__copy">
-              <p>
-                Regortz Estates was founded on a simple conviction: discerning buyers deserve unhurried,
-                architecturally literate storytelling rather than generic listing portals.
-              </p>
-              <p>
-                Every residence we represent is documented through cinema-grade walkthroughs, honest
-                neighborhood critiques, and transparent advisory.
-              </p>
-            </div>
-            <a href="#video-reviews" class="read-more">Watch Our Approach <span>&rarr;</span></a>
-          </div>
-
-          <div class="editorial-intro__visual reveal-up">
-            <div class="editorial-intro__img-wrap">
-              <img
-                src="assets/images/editorial-living.jpg"
-                alt="Minimalist luxury living room with floor-to-ceiling glass"
-                loading="lazy"
-                decoding="async"
-                width="1200"
-                height="900"
-                class="parallax-img"
-              >
-            </div>
-            <div class="editorial-intro__caption">
-              <p>&ldquo;Architecture is the learned game, correct and magnificent, of forms assembled in the light.&rdquo;</p>
-              <span>Regortz Editorial Monograph</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. CINEMATIC PROPERTY VIDEO REVIEWS -->
-    <section class="video-reviews" id="video-reviews">
-      <div class="container">
-        <div class="section-header-split reveal-up">
-          <div>
-            <span class="micro-label">Regortz Original Films</span>
-            <h2 class="section-title">
-              Step Inside.<br>
-              See <span class="serif-italic">Beyond the Listing.</span>
-            </h2>
-          </div>
-          <span class="gold-divider"></span>
-        </div>
-
-        <div class="video-showcase">
-          <!-- Featured Video -->
-          <article class="video-card video-card--featured reveal-up" data-video-id="8B9OaGMvxaU" data-title="Inside Gurugram's Most Private Golf-Facing Sky Villa" data-score="9.4" role="button" tabindex="0" aria-label="Play film: Inside DLF Camellias Sky Villa">
-            <div class="video-card__thumb">
-              <img
-                src="assets/images/offer-films.jpg"
-                alt="DLF Camellias Sky Villa Interior Film"
-                loading="lazy"
-                decoding="async"
-                width="1200"
-                height="800"
-              >
-              <div class="video-card__scrim"></div>
-              <div class="review-score-badge">
-                <strong>9.4</strong><span>/ 10</span>
-              </div>
-              <button class="play-btn" type="button" aria-label="Play Video">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <polygon points="6,4 20,12 6,20"></polygon>
-                </svg>
-              </button>
-              <div class="video-card__info">
-                <div class="video-card__meta">
-                  <span>Owner&rsquo;s Video Review</span>
-                  <span>&bull;</span>
-                  <span>12:40 Min</span>
-                </div>
-                <h3 class="video-card__title">Inside Gurugram&rsquo;s Most Private Golf-Facing Sky Villa</h3>
-                <p class="video-card__loc">DLF Phase 5, Gurugram</p>
-                <p class="video-card__verdict">&ldquo;Unmatched golf-course views and acoustic privacy, with rare double-height natural light.&rdquo;</p>
-                <div class="review-params">
-                  <div class="review-param">
-                    <span>Architecture</span>
-                    <div class="review-bar"><i style="width: 96%"></i></div>
-                    <strong>9.6</strong>
-                  </div>
-                  <div class="review-param">
-                    <span>Natural Light</span>
-                    <div class="review-bar"><i style="width: 94%"></i></div>
-                    <strong>9.4</strong>
-                  </div>
-                  <div class="review-param">
-                    <span>Location &amp; Privacy</span>
-                    <div class="review-bar"><i style="width: 92%"></i></div>
-                    <strong>9.2</strong>
-                  </div>
-                  <div class="review-param">
-                    <span>Value</span>
-                    <div class="review-bar"><i style="width: 90%"></i></div>
-                    <strong>9.0</strong>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Two Smaller Video Previews -->
-          <div class="video-stack">
-            <article class="video-card video-card--small reveal-up" data-video-id="M7lc1UVf-VE" data-title="A Sea-Facing Duplex Above Worli" data-score="9.1" role="button" tabindex="0" aria-label="Play film: Worli Sea-Face Penthouse Tour">
-              <div class="video-card__thumb">
-                <img
-                  src="assets/images/video-worli.jpg"
-                  alt="Worli Sea-Face Penthouse Tour"
-                  loading="lazy"
-                  decoding="async"
-                  width="900"
-                  height="562"
-                >
-                <div class="video-card__scrim"></div>
-                <div class="review-score-badge review-score-badge--sm">
-                  <strong>9.1</strong><span>/ 10</span>
-                </div>
-                <button class="play-btn" type="button" aria-label="Play Video">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <polygon points="6,4 20,12 6,20"></polygon>
-                  </svg>
+        <div class="testimonials-marquee">
+          <div class="testimonials-track">
+            <article class="testimonial-card video-card" data-video-id="8B9OaGMvxaU" role="button" tabindex="0">
+              <div class="testimonial-card__media">
+                <img src="assets/images/hero-estate.jpg" alt="The Canopy Villa — North Bengaluru" loading="lazy">
+                <span class="testimonial-rating">REGORATING <strong>92/100</strong></span>
+                <button class="play-btn" type="button" aria-label="Watch Buyer Story">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
                 </button>
-                <div class="video-card__info">
-                  <div class="video-card__meta">
-                    <span>Penthouse Review</span>
-                    <span>&bull;</span>
-                    <span>08:15 Min</span>
-                  </div>
-                  <h3 class="video-card__title">A Sea-Facing Duplex Above Worli</h3>
-                  <p class="video-card__loc">Worli, Mumbai &bull; View 9.5 &bull; Privacy 8.9</p>
-                </div>
+              </div>
+              <div class="testimonial-card__body">
+                <p>&ldquo;The REGORATING breakdown saved us weeks of site visits. We knew the exact pros and cons before stepping in.&rdquo;</p>
+                <cite>&mdash; Aarav Mehta &bull; The Canopy Villa, North Bengaluru</cite>
               </div>
             </article>
 
-            <article class="video-card video-card--small reveal-up" data-video-id="ysz5S6PUM-U" data-title="Laterite & Light: An Assagao Courtyard Estate" data-score="9.3" role="button" tabindex="0" aria-label="Play film: Assagao Heritage Villa Review">
-              <div class="video-card__thumb">
-                <img
-                  src="assets/images/video-goa.jpg"
-                  alt="Assagao Heritage Villa Review"
-                  loading="lazy"
-                  decoding="async"
-                  width="900"
-                  height="562"
-                >
-                <div class="video-card__scrim"></div>
-                <div class="review-score-badge review-score-badge--sm">
-                  <strong>9.3</strong><span>/ 10</span>
-                </div>
-                <button class="play-btn" type="button" aria-label="Play Video">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <polygon points="6,4 20,12 6,20"></polygon>
-                  </svg>
+            <article class="testimonial-card video-card" data-video-id="M7lc1UVf-VE" role="button" tabindex="0">
+              <div class="testimonial-card__media">
+                <img src="assets/images/prop-noida.jpg" alt="Skyline Terrace — Whitefield" loading="lazy">
+                <span class="testimonial-rating">REGORATING <strong>88/100</strong></span>
+                <button class="play-btn" type="button" aria-label="Watch Buyer Story">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
                 </button>
-                <div class="video-card__info">
-                  <div class="video-card__meta">
-                    <span>Design Critique</span>
-                    <span>&bull;</span>
-                    <span>09:50 Min</span>
-                  </div>
-                  <h3 class="video-card__title">Laterite &amp; Light: An Assagao Courtyard Estate</h3>
-                  <p class="video-card__loc">North Goa &bull; Architecture 9.6 &bull; Value 9.1</p>
-                </div>
+              </div>
+              <div class="testimonial-card__body">
+                <p>&ldquo;Honest video tours without exaggerated marketing. REGOLANDZ feels like having an architect friend review every home.&rdquo;</p>
+                <cite>&mdash; Priya Nair &bull; Skyline Terrace, Whitefield</cite>
+              </div>
+            </article>
+
+            <article class="testimonial-card video-card" data-video-id="ysz5S6PUM-U" role="button" tabindex="0">
+              <div class="testimonial-card__media">
+                <img src="assets/images/prop-delhi.jpg" alt="Heritage Courtyard — Jayanagar" loading="lazy">
+                <span class="testimonial-rating">REGORATING <strong>90/100</strong></span>
+                <button class="play-btn" type="button" aria-label="Watch Buyer Story">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+                </button>
+              </div>
+              <div class="testimonial-card__body">
+                <p>&ldquo;Direct owner connection and transparent locality ratings made our family&rsquo;s decision effortless.&rdquo;</p>
+                <cite>&mdash; Rohan Kulkarni &bull; Heritage Courtyard, Jayanagar</cite>
+              </div>
+            </article>
+
+            <article class="testimonial-card video-card" data-video-id="8B9OaGMvxaU" role="button" tabindex="0">
+              <div class="testimonial-card__media">
+                <img src="assets/images/loc-gurugram.jpg" alt="Lakeview Villa — Sarjapur" loading="lazy">
+                <span class="testimonial-rating">REGORATING <strong>85/100</strong></span>
+                <button class="play-btn" type="button" aria-label="Watch Buyer Story">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+                </button>
+              </div>
+              <div class="testimonial-card__body">
+                <p>&ldquo;Seeing the natural light and street noise in a real walkthrough gave us complete confidence.&rdquo;</p>
+                <cite>&mdash; Ananya Rao &bull; Lakeview Villa, Sarjapur</cite>
               </div>
             </article>
           </div>
@@ -631,142 +560,13 @@
       </div>
     </section>
 
-    <!-- 7. EXPLORE LOCATIONS — ASYMMETRIC PHOTOGRAPHIC LAYOUT -->
-    <section class="locations-section" id="locations">
+    <!-- 6B. THE REGOLANDZ JOURNAL / BLOGS -->
+    <section class="journal-section" id="blogs">
       <div class="container">
         <div class="section-header-split reveal-up">
           <div>
-            <span class="micro-label">Prime Corridors</span>
-            <h2 class="section-title">Explore <span class="serif-italic">Destinations</span></h2>
-          </div>
-          <span class="gold-divider"></span>
-        </div>
-
-        <div class="locations-grid">
-          <a href="#properties" class="location-card location-card--hero reveal-up">
-            <img src="assets/images/loc-delhi.jpg" alt="New Delhi" loading="lazy" decoding="async" width="1000" height="1000">
-            <div class="location-card__overlay"></div>
-            <div class="location-card__content">
-              <div>
-                <h3 class="location-card__name">New Delhi</h3>
-                <p class="location-card__count">14 Curated Estates</p>
-              </div>
-              <span class="location-card__arrow">&#8599;</span>
-            </div>
-          </a>
-
-          <a href="#properties" class="location-card reveal-up">
-            <img src="assets/images/loc-gurugram.jpg" alt="Gurugram" loading="lazy" decoding="async" width="800" height="600">
-            <div class="location-card__overlay"></div>
-            <div class="location-card__content">
-              <div>
-                <h3 class="location-card__name">Gurugram</h3>
-                <p class="location-card__count">22 Residences</p>
-              </div>
-              <span class="location-card__arrow">&#8599;</span>
-            </div>
-          </a>
-
-          <a href="#properties" class="location-card reveal-up">
-            <img src="assets/images/loc-noida.jpg" alt="Noida" loading="lazy" decoding="async" width="800" height="600">
-            <div class="location-card__overlay"></div>
-            <div class="location-card__content">
-              <div>
-                <h3 class="location-card__name">Noida</h3>
-                <p class="location-card__count">11 Sky Villas</p>
-              </div>
-              <span class="location-card__arrow">&#8599;</span>
-            </div>
-          </a>
-
-          <a href="#properties" class="location-card reveal-up">
-            <img src="assets/images/loc-mumbai.jpg" alt="Mumbai" loading="lazy" decoding="async" width="800" height="600">
-            <div class="location-card__overlay"></div>
-            <div class="location-card__content">
-              <div>
-                <h3 class="location-card__name">Mumbai</h3>
-                <p class="location-card__count">18 Sea-View Homes</p>
-              </div>
-              <span class="location-card__arrow">&#8599;</span>
-            </div>
-          </a>
-
-          <a href="#properties" class="location-card reveal-up">
-            <img src="assets/images/loc-goa.jpg" alt="Bengaluru &amp; Goa" loading="lazy" decoding="async" width="800" height="600">
-            <div class="location-card__overlay"></div>
-            <div class="location-card__content">
-              <div>
-                <h3 class="location-card__name">Bengaluru &amp; Goa</h3>
-                <p class="location-card__count">16 Garden &amp; Coastal Villas</p>
-              </div>
-              <span class="location-card__arrow">&#8599;</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. WHY CHOOSE US — SPLIT SCREEN -->
-    <section class="why-us">
-      <div class="why-us__media">
-        <img
-          src="assets/images/why-us.jpg"
-          alt="Bespoke architectural staircase and marble foyer"
-          loading="lazy"
-          decoding="async"
-          width="1100"
-          height="1200"
-        >
-        <div class="why-us__badge">
-          <strong>120+</strong>
-          <span>Property Films Produced</span>
-        </div>
-      </div>
-
-      <div class="why-us__content">
-        <div class="reveal-up">
-          <span class="micro-label">The Regortz Standard</span>
-          <h2 class="section-title">Why Discerning <span class="serif-italic">Buyers</span> Trust Us</h2>
-          <p class="why-us__desc">
-            We combine architectural journalism with private wealth-grade real estate advisory.
-          </p>
-        </div>
-
-        <div class="feature-list">
-          <div class="feature-item reveal-up">
-            <div class="feature-item__icon" aria-hidden="true">01</div>
-            <div>
-              <h3>Carefully Curated Properties</h3>
-              <p>Only residences that meet strict benchmarks in architecture, natural light, and provenance.</p>
-            </div>
-          </div>
-
-          <div class="feature-item reveal-up">
-            <div class="feature-item__icon" aria-hidden="true">02</div>
-            <div>
-              <h3>Authentic Video Walkthroughs</h3>
-              <p>Unscripted, cinema-grade tours showing true proportions, acoustics, and surroundings.</p>
-            </div>
-          </div>
-
-          <div class="feature-item reveal-up">
-            <div class="feature-item__icon" aria-hidden="true">03</div>
-            <div>
-              <h3>Transparent Property Insights</h3>
-              <p>Clear title diligence, micro-market price benchmarks, and zero-pressure advisory.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. PROPERTY JOURNAL / LATEST INSIGHTS -->
-    <section class="journal-section" id="journal">
-      <div class="container">
-        <div class="section-header-split reveal-up">
-          <div>
-            <span class="micro-label">Editorial</span>
-            <h2 class="section-title">The Property <span class="serif-italic">Journal</span></h2>
+            <span class="micro-label">The REGOLANDZ Journal</span>
+            <h2 class="section-title">Market Insights &amp; <span class="serif-italic">Blogs</span></h2>
           </div>
           <span class="gold-divider"></span>
         </div>
@@ -774,54 +574,47 @@
         <div class="journal-layout">
           <article class="journal-featured reveal-up">
             <div class="journal-featured__img">
-              <img
-                src="assets/images/journal-featured.jpg"
-                alt="Modernist Indian home interior"
-                loading="lazy"
-                decoding="async"
-                width="1000"
-                height="625"
-              >
+              <img src="assets/images/journal-featured.jpg" alt="Courtyard Modernism" loading="lazy" width="1000" height="625">
             </div>
             <span class="micro-label">Architecture &amp; Design</span>
-            <h3 class="journal-featured__title">The Return of Courtyard Modernism in Lutyens&rsquo; Delhi</h3>
+            <h3 class="journal-featured__title">Why Video Walkthroughs Outperform Staged Real Estate Photos</h3>
             <p class="journal-featured__excerpt">
-              How contemporary Indian architects are reinterpreting passive cooling, stone craftsmanship, and private gardens for ultra-prime urban plots.
+              How unscripted 4K tours reveal true proportions, natural light, and neighborhood acoustics before you ever schedule a site visit.
             </p>
-            <a href="#enquiry" class="read-more">Read Essay <span>&rarr;</span></a>
+            <a href="#contact" class="read-more">Read Essay <span>&rarr;</span></a>
           </article>
 
           <div class="journal-list">
             <article class="journal-item reveal-up">
               <div class="journal-item__img">
-                <img src="assets/images/journal-1.jpg" alt="Buying Guide" loading="lazy" decoding="async" width="500" height="375">
+                <img src="assets/images/journal-1.jpg" alt="Buying Guide" loading="lazy" width="500" height="375">
               </div>
               <div>
                 <span class="micro-label">Buying Guide</span>
-                <h3 class="journal-item__title">Evaluating Golf Course Road Penthouses in 2026</h3>
-                <a href="#enquiry" class="read-more">Read Guide <span>&rarr;</span></a>
+                <h3 class="journal-item__title">Understanding the 100-Point REGORATING Benchmark</h3>
+                <a href="#ratings" class="read-more">Read Guide <span>&rarr;</span></a>
               </div>
             </article>
 
             <article class="journal-item reveal-up">
               <div class="journal-item__img">
-                <img src="assets/images/journal-2.jpg" alt="Location Guide" loading="lazy" decoding="async" width="500" height="375">
+                <img src="assets/images/journal-2.jpg" alt="Locality Guide" loading="lazy" width="500" height="375">
               </div>
               <div>
-                <span class="micro-label">Location Guide</span>
-                <h3 class="journal-item__title">Why Assagao &amp; Moira Remain Goa&rsquo;s Most Resilient Villa Markets</h3>
-                <a href="#enquiry" class="read-more">Read Guide <span>&rarr;</span></a>
+                <span class="micro-label">Locality Guide</span>
+                <h3 class="journal-item__title">North Bengaluru vs. Whitefield: 2026 Villa Appreciation</h3>
+                <a href="#localities" class="read-more">Read Guide <span>&rarr;</span></a>
               </div>
             </article>
 
             <article class="journal-item reveal-up">
               <div class="journal-item__img">
-                <img src="assets/images/loc-goa.jpg" alt="Interior Craft" loading="lazy" decoding="async" width="500" height="375">
+                <img src="assets/images/loc-goa.jpg" alt="Interior Craft" loading="lazy" width="500" height="375">
               </div>
               <div>
-                <span class="micro-label">Interiors</span>
-                <h3 class="journal-item__title">Acoustic Privacy &amp; Natural Light in High-Rise Living</h3>
-                <a href="#enquiry" class="read-more">Read Article <span>&rarr;</span></a>
+                <span class="micro-label">Real Estate Education</span>
+                <h3 class="journal-item__title">Checklist: 7 Things to Verify Before Direct Owner Deals</h3>
+                <a href="#contact" class="read-more">Read Article <span>&rarr;</span></a>
               </div>
             </article>
           </div>
@@ -829,79 +622,94 @@
       </div>
     </section>
 
-    <!-- 10. PREMIUM ENQUIRY SECTION -->
-    <section class="enquiry-cta" id="enquiry">
-      <img
-        src="assets/images/hero-villa.jpg"
-        alt="Luxury residence exterior at twilight"
-        class="enquiry-cta__bg"
-        loading="lazy"
-        decoding="async"
-        width="1600"
-        height="900"
-      >
+    <!-- 6C. FREQUENTLY ASKED QUESTIONS -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="faq-header reveal-up">
+            <span class="offer-bracket">[ FAQ ]</span>
+            <h2 class="section-title">Questions, <span class="serif-italic">Answered.</span></h2>
+            <p class="faq-subtitle">
+              Everything you need to know about how REGOLANDZ tours, rates, and connects you with verified properties.
+            </p>
+          </div>
+
+          <div class="faq-list reveal-up">
+            <details class="faq-item" open>
+              <summary>How is the REGORATING 100-point score calculated?</summary>
+              <p>Every property is inspected in person and scored across four weighted pillars: Build &amp; Architecture, Natural Light &amp; Ventilation, Locality &amp; Acoustic Privacy, and Long-Term Value.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Are REGOLANDZ video tours sponsored by developers?</summary>
+              <p>No. Our walkthroughs are independent, unscripted reviews highlighting both strengths and honest trade-offs so buyers can decide with clarity.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How do direct owner connections work?</summary>
+              <p>Once you shortlist a REGORATED property, our team facilitates a direct introduction to the verified owner or developer with zero middleman clutter.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I request a REGOLANDZ tour for my own property?</summary>
+              <p>Yes. Click &ldquo;Contact Us&rdquo; below to submit your property details, and our editorial film crew will schedule an in-person assessment.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. THE REGOLANDZ JOURNAL & SHOWCASE CTA -->
+    <section class="enquiry-cta" id="contact">
+      <img src="assets/images/hero-villa.jpg" alt="Luxury residence" class="enquiry-cta__bg" loading="lazy" width="1600" height="900">
       <div class="enquiry-cta__inner reveal-up">
-        <span class="micro-label">Private Consultation</span>
+        <span class="micro-label">The REGOLANDZ Journal</span>
+        <p class="journal-tags">Market insights &middot; Real estate education &middot; Buying guides</p>
         <h2 class="enquiry-cta__title">
-          Your Next Chapter<br>
-          Begins With An <span class="serif-italic">Address.</span>
+          Have a property worth <span class="serif-italic">showcasing?</span>
         </h2>
         <p class="enquiry-cta__text">
-          Schedule a private viewing or request an unedited property dossier from our senior advisory team.
+          Let REGOLANDZ tell its story.
         </p>
         <div class="enquiry-cta__actions">
-          <a href="mailto:concierge@regortz.in?subject=Private%20Property%20Enquiry" class="btn-gold-solid magnetic-btn">Enquire Now</a>
+          <a href="mailto:concierge@regolandz.in?subject=Showcase%20Property" class="btn-gold-solid magnetic-btn">Contact Us</a>
           <a href="tel:+919810045678" class="btn-gold-outline">+91 98100 45678</a>
-          <a href="https://wa.me/919810045678" target="_blank" rel="noopener noreferrer" class="btn-gold-outline">WhatsApp Advisory</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 11. FOOTER -->
+  <!-- FOOTER (Includes FAQ & Blogs) -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#home" class="brand-logo">
-            <span class="brand-logo__mark">R</span>
-            <span class="brand-logo__text">
-              <span class="brand-logo__name">Regortz</span>
-              <span class="brand-logo__sub">Private Estates</span>
-            </span>
+            <img src="assets/logo.png" alt="REGOLANDZ." class="brand-logo__img" height="38">
           </a>
-          <p>
-            India&rsquo;s premier luxury real estate film studio and private property advisory, crafting honest visual perspectives on extraordinary homes.
-          </p>
+          <p>Real tours. Transparent reviews. Direct connections.</p>
         </div>
 
         <div>
-          <h4 class="footer-heading">Navigation</h4>
+          <h4 class="footer-heading">Explore</h4>
           <ul class="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#properties">Properties</a></li>
-            <li><a href="#video-reviews">Video Reviews</a></li>
-            <li><a href="#locations">Locations</a></li>
-            <li><a href="#about">About Us</a></li>
+            <li><a href="#explore-properties">Explore Properties</a></li>
+            <li><a href="#property-tours">Property Tours</a></li>
+            <li><a href="#ratings">Ratings &amp; Reviews</a></li>
+            <li><a href="#why-us">Why us?</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-heading">Locations</h4>
+          <h4 class="footer-heading">Resources</h4>
           <ul class="footer-links">
-            <li><a href="#locations">New Delhi</a></li>
-            <li><a href="#locations">Gurugram</a></li>
-            <li><a href="#locations">Noida</a></li>
-            <li><a href="#locations">Mumbai</a></li>
-            <li><a href="#locations">Bengaluru &amp; Goa</a></li>
+            <li><a href="#contact">FAQ</a></li>
+            <li><a href="#contact">Blogs &amp; Journal</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-heading">Private Dispatch</h4>
-          <p style="font-size: 0.88rem; color: var(--text-light-muted);">
-            Receive off-market dossiers and new property films.
-          </p>
+          <h4 class="footer-heading">Newsletter</h4>
+          <p style="font-size: 0.88rem; color: var(--text-light-muted);">Get new REGORATED property tours weekly.</p>
           <form class="newsletter-form" id="newsletterForm">
             <input type="email" placeholder="Your email address" required aria-label="Email address">
             <button type="submit">Join</button>
@@ -910,10 +718,10 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 Regortz Private Estates. All rights reserved.</p>
+        <p>&copy; 2026 REGOLANDZ. All rights reserved.</p>
         <div class="footer-legal">
-          <a href="#enquiry">Privacy Policy</a>
-          <a href="#enquiry">Terms of Use</a>
+          <a href="#contact">Privacy Policy</a>
+          <a href="#contact">Terms of Use</a>
         </div>
       </div>
     </div>
@@ -927,9 +735,21 @@
     </div>
   </div>
 
-  <!-- Deferred Scripts -->
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Property Gallery Viewer">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close Gallery">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous Image">&larr;</button>
+    <div class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-meta">
+        <span id="lightboxCaption"></span>
+        <span id="lightboxCounter"></span>
+      </div>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next Image">&rarr;</button>
+  </div>
+
   <script src="js/navigation.js" defer></script>
-  <script src="js/property-filter.js" defer></script>
   <script src="js/video-player.js" defer></script>
   <script src="js/animations.js" defer></script>
   <script src="js/main.js" defer></script>
